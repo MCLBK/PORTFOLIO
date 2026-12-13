@@ -1047,3 +1047,89 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   .mast-name{ font-size:1rem; gap:8px; }
   .mast-tools{ gap:13px; }
 }
+
+/* ---------- Musique : menu ♪ et lecteur Diyilem ---------- */
+.music{ position:relative; display:flex; }
+.music-menu{
+  position:absolute;
+  top:calc(100% + 14px);
+  right:-12px;
+  z-index:60;
+  width:250px;
+  background:var(--card);
+  border:1px solid var(--ink);
+  border-radius:var(--r);
+  box-shadow:5px 5px 0 var(--ink);
+  padding:6px;
+}
+.music-menu[hidden]{ display:none; }
+.mm-head{
+  padding:8px 10px 6px;
+  font-family:var(--display);
+  font-size:.7rem;
+  font-weight:600;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--ink-3);
+}
+.music-menu button{
+  display:block;
+  width:100%;
+  text-align:left;
+  padding:9px 10px 9px 28px;
+  border-radius:4px;
+  position:relative;
+  color:var(--ink);
+}
+.music-menu button:hover{ background:var(--tint); }
+.music-menu button[aria-pressed="true"]::before{
+  content:"";
+  position:absolute;
+  left:11px; top:50%;
+  width:7px; height:7px;
+  margin-top:-4px;
+  border-radius:50%;
+  background:var(--spot);
+}
+.mm-t{ display:block; font-family:var(--display); font-weight:700; font-size:.95rem; }
+.mm-s{ display:block; font-style:italic; font-size:.85rem; color:var(--ink-2); margin-top:1px; }
+.music-menu .mm-off{ border-top:1px solid var(--rule); border-radius:0 0 4px 4px; margin-top:4px; }
+.music-menu .mm-off .mm-t{ font-weight:500; font-size:.85rem; color:var(--ink-2); }
+
+.music-dock{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:70;
+  width:300px;
+  background:var(--card);
+  border:1px solid var(--ink);
+  border-radius:var(--r);
+  box-shadow:5px 5px 0 var(--ink);
+  overflow:hidden;
+}
+.md-head{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 6px 6px 12px;
+  border-bottom:1px solid var(--line);
+}
+.md-title{ flex:1; font-family:var(--display); font-weight:700; font-size:.9rem; }
+.md-title em{ font-family:var(--text); font-weight:400; color:var(--ink-2); }
+.md-btn{
+  width:28px; height:28px;
+  display:grid; place-items:center;
+  border-radius:4px;
+  font-size:1rem;
+  color:var(--ink-2);
+}
+.md-btn:hover{ background:var(--tint); color:var(--spot); }
+.md-frame{ height:252px; background:#1a1310; }
+.md-frame iframe{ display:block; width:100%; height:252px; border:0; }
+.music-dock.min .md-frame{ height:0; }
+.music-dock.min .md-head{ border-bottom:0; }
+@media (max-width:560px){
+  .music-dock{ left:10px; right:10px; bottom:10px; width:auto; }
+  .music-menu{ right:-60px; }
+}

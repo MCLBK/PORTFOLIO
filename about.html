@@ -30,7 +30,15 @@
       <div class="lang-toggle" role="group" data-i18n-aria="a11y.lang" aria-label="Langue">
         <button type="button" data-lang="fr">FR</button><span aria-hidden="true">/</span><button type="button" data-lang="en">EN</button>
       </div>
-      <button class="tool music-toggle" type="button" aria-pressed="false" data-i18n-aria="ui.music" aria-label="Musique d'ambiance">♪</button>
+      <div class="music">
+        <button class="tool music-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="music-menu" data-i18n-aria="ui.music" aria-label="Musique">♪</button>
+        <div class="music-menu" id="music-menu" hidden>
+          <p class="mm-head" data-i18n="music.title">Écouter pendant la visite</p>
+          <button type="button" data-track="ambient" aria-pressed="false"><span class="mm-t" data-i18n="music.ambient">Ambiance douce</span><span class="mm-s" data-i18n="music.ambient_sub">Instrumental original</span></button>
+          <button type="button" data-track="diyilem" aria-pressed="false"><span class="mm-t">Diyilem</span><span class="mm-s" data-i18n="music.didi_sub">Didi B · lecteur Audiomack</span></button>
+          <button type="button" data-track="off" aria-pressed="false" class="mm-off"><span class="mm-t" data-i18n="music.off">Couper la musique</span></button>
+        </div>
+      </div>
       <button class="tool theme-toggle" type="button" data-i18n-aria="a11y.theme" aria-label="Basculer le thème clair / sombre">◐</button>
       <button class="tool menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
     </div>

@@ -1,6 +1,7 @@
-/* Musique d'ambiance : un instrumental doux d'inspiration afro, joué par le navigateur (Web Audio).
-   Aucune piste audio à télécharger, aucun droit d'auteur tiers. Coupée par défaut : le visiteur la lance
-   avec le bouton ♪, et son choix est mémorisé d'une page à l'autre. */
+/* Musique : coupée par défaut, le bouton ♪ ouvre un petit menu.
+   - « Ambiance douce » : instrumental original d'inspiration afro, joué par le navigateur (Web Audio).
+   - « Diyilem » de Didi B : lecteur officiel Audiomack, dans un encadré réductible en bas de l'écran.
+   Le choix est mémorisé d'une page à l'autre. */
 (function () {
   'use strict';
   var KEY = 'bk-music';
@@ -156,33 +157,93 @@
     ctx.resume().then(run);
     sync();
   }
-  function stop() { playing = false; halt(0.8); sync(); }
+  function stop() { playing = false; pending = false; halt(0.8); sync(); }
 
-  var btn;
+  /* ---------- Menu ♪ : instrumental, « Diyilem » de Didi B (lecteur officiel Audiomack), ou rien ---------- */
+  var DIYILEM = 'https://audiomack.com/embed/didib/song/diyilem';
+  var btn, menu, dock;
+
+  function tr(key, fallback) {
+    var lang = document.documentElement.getAttribute('lang') || 'fr';
+    try { return (translations[lang] && translations[lang][key]) || fallback; } catch (e) { return fallback; }
+  }
+  function choice() { return localStorage.getItem(KEY) || 'off'; }
+
   function sync() {
     if (!btn) return;
-    btn.setAttribute('aria-pressed', playing ? 'true' : 'false');
-    btn.classList.toggle('on', playing);
+    var c = playing ? 'on' : (dock ? 'diyilem' : 'off');
+    btn.classList.toggle('on', c !== 'off');
+    if (menu) menu.querySelectorAll('[data-track]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-track') === c ? 'true' : 'false');
+    });
+  }
+
+  function openDock() {
+    if (dock) { dock.classList.remove('min'); return; }
+    dock = document.createElement('div');
+    dock.className = 'music-dock';
+    dock.setAttribute('role', 'region');
+    dock.setAttribute('aria-label', 'Diyilem · Didi B');
+    dock.innerHTML =
+      '<div class="md-head"><span class="md-title">Diyilem <em>· Didi B</em></span>' +
+      '<button type="button" class="md-btn md-min"></button>' +
+      '<button type="button" class="md-btn md-close">×</button></div>' +
+      '<div class="md-frame"><iframe src="' + DIYILEM + '" title="Diyilem · Didi B (Audiomack)" ' +
+      'width="100%" height="252" scrolling="no" frameborder="0" allow="autoplay; encrypted-media"></iframe></div>';
+    document.body.appendChild(dock);
+    var min = dock.querySelector('.md-min'), close = dock.querySelector('.md-close');
+    var label = function () {
+      var isMin = dock.classList.contains('min');
+      min.textContent = isMin ? '▴' : '▾';
+      min.setAttribute('aria-label', isMin ? tr('music.expand', 'Agrandir le lecteur') : tr('music.reduce', 'Réduire le lecteur'));
+      min.setAttribute('aria-expanded', isMin ? 'false' : 'true');
+      close.setAttribute('aria-label', tr('music.close', 'Fermer le lecteur'));
+    };
+    min.addEventListener('click', function () { dock.classList.toggle('min'); label(); });
+    close.addEventListener('click', function () { closeDock(); localStorage.setItem(KEY, 'off'); sync(); });
+    label();
+  }
+  function closeDock() { if (dock) { dock.remove(); dock = null; } }
+
+  function pick(track) {
+    if (track === 'ambient') { closeDock(); start(); }
+    else if (track === 'diyilem') { if (playing) stop(); openDock(); }
+    else { if (playing) stop(); closeDock(); }
+    localStorage.setItem(KEY, track === 'ambient' ? 'on' : track);
+    sync();
+  }
+
+  function setMenu(open) {
+    if (!menu) return;
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
 
   document.addEventListener('DOMContentLoaded', function () {
     btn = document.querySelector('.music-toggle');
-    if (!btn) return;
+    menu = document.getElementById('music-menu');
+    if (!btn || !menu) return;
     btn.addEventListener('mouseenter', function () { btn.title = btn.getAttribute('aria-label') || ''; });
-    btn.addEventListener('click', function () {
-      if (playing && !pending) { stop(); localStorage.setItem(KEY, 'off'); }
-      else { start(); localStorage.setItem(KEY, 'on'); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); setMenu(menu.hidden); });
+    menu.querySelectorAll('[data-track]').forEach(function (b) {
+      b.addEventListener('click', function () { pick(b.getAttribute('data-track')); setMenu(false); btn.focus(); });
     });
-    // Choix mémorisé : le navigateur exige un geste du visiteur, donc on reprend au premier clic ou touche.
-    if (localStorage.getItem(KEY) === 'on') {
-      playing = true; pending = true; sync();
+    document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) setMenu(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); btn.focus(); } });
+
+    // Choix mémorisé d'une page à l'autre
+    var c = choice();
+    if (c === 'diyilem') openDock();            // le lecteur revient ; le visiteur relance la lecture
+    if (c === 'on') {                            // l'instrumental reprend au premier geste du visiteur
+      playing = true; pending = true;
       var resume = function (e) {
-        if (e.target.closest && e.target.closest('.music-toggle')) return;
+        if (e.target.closest && e.target.closest('.music-toggle, .music-menu')) return;
         if (pending) start();
         ['pointerdown', 'keydown'].forEach(function (ev) { document.removeEventListener(ev, resume, true); });
       };
       ['pointerdown', 'keydown'].forEach(function (ev) { document.addEventListener(ev, resume, true); });
     }
+    sync();
   });
 
   // onglet masqué : on met en pause, puis on reprend au retour
