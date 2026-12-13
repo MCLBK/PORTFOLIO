@@ -97,19 +97,25 @@
       <a class="see-all" href="projects.html"><span data-i18n="home.projects.see_all">Tous les projets</span> →</a>
     </div>
     <ul class="project-grid">
-      <li class="card lift project-card featured">
-        <div class="top">
-          <span class="meta"><span class="chip" data-i18n="kind.final">Projet de fin d'études</span><span class="chip">2026</span></span>
+      <li class="card lift project-card featured has-shots">
+        <div class="shots">
+          <img class="phone p1" src="assets/projects/riceguard-accueil.webp" width="480" height="992" loading="lazy" decoding="async" alt="Écran d'accueil de l'application RiceGuard" data-i18n-alt="alt.rg_home">
+          <img class="phone p2" src="assets/projects/riceguard-resultat.webp" width="480" height="992" loading="lazy" decoding="async" alt="Diagnostic RiceGuard : helminthosporiose détectée sur une feuille de riz" data-i18n-alt="alt.rg_result">
         </div>
-        <h3 data-i18n="p.riceguard.title">RiceGuard</h3>
-        <p class="role" data-i18n="p.riceguard.role">Détection de maladies du riz par vision par ordinateur</p>
-        <p class="desc" data-i18n="p.riceguard.desc">Application Android hors-ligne qui détecte quatre maladies du riz à partir d'une photo : blast, brûlure bactérienne, tache brune et tungro. Modèle MobileNetV2 entraîné sur 5 754 images, puis quantifié en INT8 : de 13,2 Mo à 3,3 Mo, et de 210 ms à 45 ms d'inférence sur téléphone.</p>
-        <ul class="metrics">
-          <li><span class="m-value">99 %</span><span class="m-label" data-i18n="m.accuracy">précision en validation</span></li>
-          <li><span class="m-value" data-i18n="m.size_value">3,3 Mo</span><span class="m-label" data-i18n="m.size">modèle (au lieu de 13,2 Mo)</span></li>
-          <li><span class="m-value">45 ms</span><span class="m-label" data-i18n="m.latency">par prédiction (au lieu de 210 ms)</span></li>
-        </ul>
-        <div class="tags"><span>MobileNetV2</span><span>TensorFlow Lite</span><span>React Native</span></div>
+        <div class="body">
+          <div class="top">
+            <span class="meta"><span class="chip" data-i18n="kind.final">Projet de fin d'études</span><span class="chip">2026</span></span>
+          </div>
+          <h3 data-i18n="p.riceguard.title">RiceGuard</h3>
+          <p class="role" data-i18n="p.riceguard.role">Détection de maladies du riz par vision par ordinateur</p>
+          <p class="desc" data-i18n="p.riceguard.desc">Application Android hors-ligne qui détecte quatre maladies du riz à partir d'une photo : blast, brûlure bactérienne, tache brune et tungro. Modèle MobileNetV2 entraîné sur 5 754 images, puis quantifié en INT8 : de 13,2 Mo à 3,3 Mo, et de 210 ms à 45 ms d'inférence sur téléphone.</p>
+          <ul class="metrics">
+            <li><span class="m-value">99 %</span><span class="m-label" data-i18n="m.accuracy">précision en validation</span></li>
+            <li><span class="m-value" data-i18n="m.size_value">3,3 Mo</span><span class="m-label" data-i18n="m.size">modèle (au lieu de 13,2 Mo)</span></li>
+            <li><span class="m-value">45 ms</span><span class="m-label" data-i18n="m.latency">par prédiction (au lieu de 210 ms)</span></li>
+          </ul>
+          <div class="tags"><span>MobileNetV2</span><span>TensorFlow Lite</span><span>React Native</span></div>
+        </div>
       </li>
       <li class="card lift project-card">
         <div class="top">

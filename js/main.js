@@ -35,6 +35,14 @@ const translations = {
     "skills.code": "Langages & données",
     "skills.ml": "IA & machine learning",
     "skills.frameworks": "Frameworks & bibliothèques",
+    "p.riceguard.eval": "Voir l'évaluation du modèle",
+    "fig.curves": "Précision et perte sur 20 époques, entraînement et validation.",
+    "fig.matrix": "Matrice de confusion : 1 709 bonnes prédictions sur 1 726 images d'évaluation.",
+    "fig.open": "Agrandir",
+    "alt.rg_home": "Écran d'accueil de l'application RiceGuard",
+    "alt.rg_result": "Diagnostic RiceGuard : helminthosporiose détectée sur une feuille de riz",
+    "alt.rg_curves": "Courbes de précision et de perte du modèle RiceGuard",
+    "alt.rg_matrix": "Matrice de confusion du modèle RiceGuard sur quatre maladies",
     "ui.menu": "Menu",
     "ui.close": "Fermer",
     "ui.first": "1re",
@@ -216,6 +224,14 @@ const translations = {
     "skills.code": "Languages & data",
     "skills.ml": "AI & machine learning",
     "skills.frameworks": "Frameworks & libraries",
+    "p.riceguard.eval": "See the model evaluation",
+    "fig.curves": "Accuracy and loss over 20 epochs, training and validation.",
+    "fig.matrix": "Confusion matrix: 1,709 correct predictions out of 1,726 evaluation images.",
+    "fig.open": "Enlarge",
+    "alt.rg_home": "RiceGuard app home screen",
+    "alt.rg_result": "RiceGuard diagnosis: brown spot detected on a rice leaf",
+    "alt.rg_curves": "RiceGuard model accuracy and loss curves",
+    "alt.rg_matrix": "RiceGuard model confusion matrix across four diseases",
     "ui.menu": "Menu",
     "ui.close": "Close",
     "ui.first": "1st",
@@ -415,6 +431,10 @@ function applyLang(lang){
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
     if (dict[key] !== undefined) el.textContent = dict[key];
+  });
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+    const key = el.getAttribute('data-i18n-alt');
+    if (dict[key] !== undefined) el.setAttribute('alt', dict[key]);
   });
   document.querySelectorAll('[data-i18n-aria]').forEach(el => {
     const key = el.getAttribute('data-i18n-aria');

@@ -935,3 +935,118 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   body{ background:#fff; color:#000; font-size:12pt; }
   .card{ break-inside:avoid; }
 }
+
+/* ---------- Captures de projet (RiceGuard) ---------- */
+.project-card.has-shots{ padding:0; overflow:hidden; }
+.project-card.has-shots .body{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  flex:1;
+  padding:clamp(20px, 2.4vw, 28px);
+}
+.shots{
+  position:relative;
+  height:230px;
+  overflow:hidden;
+  background:var(--tint);
+  border-bottom:1px solid var(--line);
+  background-image:repeating-linear-gradient(0deg, transparent 0 23px, var(--rule) 23px 24px);
+}
+.phone{
+  position:absolute;
+  width:150px;
+  height:auto;
+  border:5px solid #15130F;
+  border-radius:20px;
+  background:#15130F;
+}
+.phone.p1{ left:calc(50% - 160px); top:34px; }
+.phone.p2{ left:calc(50% + 4px); top:62px; box-shadow:-6px 0 0 var(--tint); }
+
+/* version large (page Projets) : texte à gauche, téléphones à droite */
+.project-card.wide{ grid-column:1 / -1; flex-direction:row-reverse; }
+.project-card.wide .shots{
+  flex:0 0 42%;
+  height:auto;
+  min-height:420px;
+  border-bottom:0;
+  border-left:1px solid var(--line);
+}
+.project-card.wide .phone{ width:clamp(150px, 15vw, 200px); }
+.project-card.wide .phone.p1{ left:auto; right:calc(50% + 2px); top:50%; transform:translateY(-56%); }
+.project-card.wide .phone.p2{ left:calc(50% - 2px); top:50%; transform:translateY(-44%); }
+@media (max-width:860px){
+  .project-card.wide{ flex-direction:column; }
+  .project-card.wide .shots{ flex:none; min-height:0; height:260px; border-left:0; border-bottom:1px solid var(--line); }
+  .project-card.wide .phone{ width:150px; }
+  .project-card.wide .phone.p1{ right:auto; left:calc(50% - 160px); top:34px; transform:none; }
+  .project-card.wide .phone.p2{ left:calc(50% + 4px); top:62px; transform:none; }
+}
+
+/* grille de la page Projets : 1 large + 3 cartes */
+.project-grid.trio{ grid-template-columns:repeat(3, minmax(0, 1fr)); }
+.project-grid.trio .project-card h3{ font-size:clamp(1.9rem, 2.6vw, 2.4rem); }
+.project-grid.trio .project-card.wide h3{ font-size:clamp(2rem, 3.6vw, 2.8rem); }
+@media (max-width:1080px){
+  .project-grid.trio{ grid-template-columns:repeat(2, minmax(0, 1fr)); }
+  .project-grid.trio > li:last-child:nth-child(even){ grid-column:1 / -1; }
+}
+@media (max-width:760px){
+  .project-grid.trio{ grid-template-columns:1fr; }
+}
+
+/* évaluation repliable */
+.eval{
+  border-top:1px solid var(--ink);
+  margin-top:4px;
+}
+.eval summary{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 0 4px;
+  cursor:pointer;
+  list-style:none;
+  font-family:var(--display);
+  font-weight:700;
+  font-stretch:80%;
+  font-size:.95rem;
+  letter-spacing:.02em;
+  text-transform:uppercase;
+}
+.eval summary::-webkit-details-marker{ display:none; }
+.eval summary::after{
+  content:"+";
+  font-size:1.3rem;
+  line-height:1;
+  color:var(--spot);
+}
+.eval[open] summary::after{ content:"−"; }
+.eval summary:hover span{ text-decoration:underline; text-underline-offset:3px; }
+.eval-grid{
+  display:grid;
+  grid-template-columns:1.6fr 1fr;
+  gap:14px;
+  padding-top:14px;
+}
+.plate{ margin:0; }
+.plate a{
+  display:block;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:8px;
+}
+.plate img{ width:100%; height:auto; display:block; }
+.plate figcaption{
+  margin-top:8px;
+  font-size:.85rem;
+  font-style:italic;
+  line-height:1.35;
+  color:var(--ink-2);
+}
+@media (max-width:560px){
+  .eval-grid{ grid-template-columns:1fr; }
+}
