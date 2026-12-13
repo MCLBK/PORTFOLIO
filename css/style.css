@@ -1024,24 +1024,17 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   .eval-grid{ grid-template-columns:1fr; }
 }
 
-/* illustrations de projets (TellmE, orientation) : dessinées aux couleurs du site */
-.visual{ display:grid; place-items:center; }
-.ill{ width:100%; height:100%; max-width:520px; display:block; }
-.ill .f-card{ fill:var(--card); }
-.ill .f-paper{ fill:var(--paper); }
-.ill .f-tint{ fill:var(--tint); }
-.ill .f-ink{ fill:var(--ink); }
-.ill .f-ink2{ fill:var(--ink-2); }
-.ill .f-ink3{ fill:var(--ink-3); }
-.ill .f-rule{ fill:var(--line); }
-.ill .f-soft{ fill:var(--spot-soft); }
-.ill .f-spot{ fill:var(--spot); }
-.ill .f-none{ fill:none; }
-.ill .s-ink{ stroke:var(--ink); stroke-width:1.5; }
-.ill .s-line{ stroke:var(--line); stroke-width:1.5; fill:none; }
-.ill .s-spot{ stroke:var(--spot); stroke-width:1.5; }
-.ill path.s-spot{ fill:none; }
-.ill .thick{ stroke-width:2.5; }
-.ill .dash{ stroke-dasharray:4 4; stroke-width:2; }
-.ill .t-label{ font-family:var(--display); font-weight:700; font-size:11px; letter-spacing:.06em; fill:var(--ink-3); }
-.ill .t-chip{ font-family:var(--display); font-weight:700; font-size:11px; fill:var(--on-spot); }
+/* maquettes d'interface (TellmE, orientation) : fenêtre qui dépasse du bandeau */
+.shots.window{ display:block; }
+.win{
+  position:absolute;
+  left:7%;
+  width:86%;
+  height:auto;
+  top:28px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fff;
+  box-shadow:4px 4px 0 var(--rule);
+}
+.shots.window:focus-visible{ outline:2px solid var(--spot); outline-offset:-4px; }
