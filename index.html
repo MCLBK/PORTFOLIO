@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Brejnev KPELLY — Développeur IA</title>
+<title>Brejnev KPELLY · Développeur IA</title>
 <meta name="description" content="Brejnev KPELLY, développeur IA basé à Abomey-Calavi, Bénin. Machine learning, NLP, vision par ordinateur, développement full-stack.">
 <meta name="theme-color" content="#F1EEE7">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -19,7 +19,7 @@
 
 <header class="masthead" id="top">
   <div class="wrap mast-inner">
-    <a href="index.html" class="mast-name">Brejnev Kpelly</a>
+    <a href="index.html" class="mast-name"><span class="brand-mark" aria-hidden="true">BK</span>Brejnev Kpelly</a>
     <nav class="primary" id="primary-nav" data-i18n-aria="a11y.nav" aria-label="Navigation principale">
       <a href="index.html" data-i18n="nav.home">Accueil</a>
       <a href="projects.html" data-i18n="nav.projects">Projets</a>
@@ -63,7 +63,10 @@
     <aside class="card profile-card">
       <div class="photo">
         <img src="assets/IMG_3068.jpeg" alt="Brejnev KPELLY" width="784" height="796">
-        <span class="stamp" data-i18n="hero.location_value">Abomey-Calavi, Bénin</span>
+        <div class="photo-tag">
+          <strong>Brejnev KPELLY</strong>
+          <span><svg class="i" aria-hidden="true"><use href="#i-map-pin"/></svg><span data-i18n="hero.location_value">Abomey-Calavi, Bénin</span></span>
+        </div>
       </div>
       <div class="contacts">
         <div class="contact-row">
@@ -96,12 +99,11 @@
     <ul class="project-grid">
       <li class="card lift project-card featured">
         <div class="top">
-          <span class="tile spot"><svg class="i" aria-hidden="true"><use href="#i-leaf"/></svg></span>
           <span class="meta"><span class="chip" data-i18n="kind.final">Projet de fin d'études</span><span class="chip">2026</span></span>
         </div>
         <h3 data-i18n="p.riceguard.title">RiceGuard</h3>
         <p class="role" data-i18n="p.riceguard.role">Détection de maladies du riz par vision par ordinateur</p>
-        <p class="desc" data-i18n="p.riceguard.desc">Application Android hors-ligne qui identifie les maladies foliaires du riz à partir d'une photo. Modèle MobileNetV2 entraîné sur 5 754 images, puis quantifié en INT8 : de 13,2 Mo à 3,3 Mo, et de 210 ms à 45 ms d'inférence sur téléphone.</p>
+        <p class="desc" data-i18n="p.riceguard.desc">Application Android hors-ligne qui détecte quatre maladies du riz à partir d'une photo : blast, brûlure bactérienne, tache brune et tungro. Modèle MobileNetV2 entraîné sur 5 754 images, puis quantifié en INT8 : de 13,2 Mo à 3,3 Mo, et de 210 ms à 45 ms d'inférence sur téléphone.</p>
         <ul class="metrics">
           <li><span class="m-value">99 %</span><span class="m-label" data-i18n="m.accuracy">précision en validation</span></li>
           <li><span class="m-value" data-i18n="m.size_value">3,3 Mo</span><span class="m-label" data-i18n="m.size">modèle (au lieu de 13,2 Mo)</span></li>
@@ -111,12 +113,11 @@
       </li>
       <li class="card lift project-card">
         <div class="top">
-          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg></span>
           <span class="meta"><span class="chip" data-i18n="kind.personal">Projet personnel</span><span class="chip">2026</span></span>
         </div>
         <h3 data-i18n="p.tellme.title">TellmE</h3>
         <p class="role" data-i18n="p.tellme.role">Assistant documentaire par recherche augmentée (RAG)</p>
-        <p class="desc" data-i18n="p.tellme.desc">Application de dialogue avec ses propres documents (PDF, DOCX, TXT) : les réponses citent la page source exacte. Interface en streaming mot-par-mot, architecture découplée pour brancher un backend réel sans réécrire les composants.</p>
+        <p class="desc" data-i18n="p.tellme.desc">Système de questions-réponses sur ses propres documents (PDF, DOCX, TXT) qui combine recherche sémantique et modèles de langage ; les réponses citent la page source exacte. Exploration des modèles d'embedding et d'une recherche hybride sémantique + lexicale, interface en streaming mot à mot.</p>
         <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span></div>
       </li>
 
@@ -145,24 +146,24 @@
         <span class="when" data-i18n="exp0.when">2026</span>
         <div class="card">
           <h3 data-i18n="exp0.role">Stagiaire en développement d'agents IA</h3>
-          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp0.org">PULSIA Group</span></span>
-          <p data-i18n="exp0.desc">Développement d'un agent IA dédié à la réservation de voyages.</p>
+          <span class="org" data-i18n="exp0.org">PULSIA Group</span>
+          <p data-i18n="exp0.desc">Contribution au développement d'un agent IA dédié à la réservation de voyages ; conception des interactions conversationnelles qui guident l'utilisateur tout au long de la réservation.</p>
         </div>
       </li>
       <li class="tl-item">
         <span class="when" data-i18n="exp1.when">Mai 2025 – Août 2025</span>
         <div class="card">
-          <h3 data-i18n="exp1.role">Stagiaire Développeur IA</h3>
-          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp1.org">Ministère de l'Économie et des Finances, Cotonou</span></span>
-          <p data-i18n="exp1.desc">Développement d'un système intelligent de gestion des missions officielles ; analyse et modélisation de données pour l'optimisation budgétaire ; intégration d'outils de prédiction des coûts en appui à la décision.</p>
+          <h3 data-i18n="exp1.role">Stagiaire en IA et analyse de données</h3>
+          <span class="org" data-i18n="exp1.org">Ministère de l'Économie et des Finances, Direction des Systèmes d'Information, Cotonou</span>
+          <p data-i18n="exp1.desc">Contribution à un système intelligent de gestion des missions officielles ; mise en place d'estimation des coûts, d'analyse de données et d'aide à la décision ; exploration d'approches prédictives pour certains processus administratifs.</p>
         </div>
       </li>
       <li class="tl-item">
         <span class="when" data-i18n="exp2.when">Août 2024 – Septembre 2024</span>
         <div class="card">
-          <h3 data-i18n="exp2.role">Stagiaire Développeur IA</h3>
-          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp2.org">Holding Bourjon Investment, Cotonou</span></span>
-          <p data-i18n="exp2.desc">Contribution à un chatbot intelligent pour une application de mentorat ; création d'une application de traitement automatique de factures ; entraînement d'un modèle de prédiction.</p>
+          <h3 data-i18n="exp2.role">Stagiaire en intelligence artificielle</h3>
+          <span class="org" data-i18n="exp2.org">Holding Bourjon Investment, Cotonou</span>
+          <p data-i18n="exp2.desc">Contribution à un chatbot d'accompagnement pour une application de mentorat ; automatisation de l'extraction d'informations sur des factures ; préparation et traitement de données pour la modélisation prédictive.</p>
         </div>
       </li>
     </ol>
@@ -176,19 +177,19 @@
     </div>
     <div class="skills-grid">
       <div class="card skill-card">
-        <div class="head"><span class="tile spot"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg></span><h3 data-i18n="skills.ml">IA & machine learning</h3></div>
+        <div class="head"><h3 data-i18n="skills.ml">IA &amp; machine learning</h3></div>
         <ul class="tags"><li>Supervised Learning</li><li>Deep Learning</li><li>Predictive Modeling</li><li>Model Evaluation</li><li>Computer Vision</li><li>NLP</li><li>Image Classification</li><li>Information Retrieval</li></ul>
       </div>
       <div class="card skill-card">
-        <div class="head"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></span><h3 data-i18n="skills.frameworks">Frameworks & bibliothèques</h3></div>
+        <div class="head"><h3 data-i18n="skills.frameworks">Frameworks &amp; bibliothèques</h3></div>
         <ul class="tags"><li>TensorFlow</li><li>TensorFlow Lite</li><li>Scikit-learn</li><li>Pandas</li><li>OpenCV</li><li>Django</li><li>FastAPI</li></ul>
       </div>
       <div class="card skill-card">
-        <div class="head"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></span><h3 data-i18n="skills.code">Langages & données</h3></div>
+        <div class="head"><h3 data-i18n="skills.code">Langages &amp; données</h3></div>
         <ul class="tags"><li>Python</li><li>SQL</li><li>HTML / CSS</li><li>SQLite</li><li>MongoDB</li></ul>
       </div>
       <div class="card skill-card">
-        <div class="head"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg></span><h3 data-i18n="skills.tools">Outils</h3></div>
+        <div class="head"><h3 data-i18n="skills.tools">Outils</h3></div>
         <ul class="tags"><li>Google Colab</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>Power BI</li><li>Word / Excel / PowerPoint</li></ul>
       </div>
     </div>
@@ -198,7 +199,8 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="foot-q" data-i18n="cta.title">Un projet, un stage, une question ? Écrivez-moi.</p>
+    <a class="foot-brand" href="index.html"><span class="brand-mark" aria-hidden="true">BK</span>Brejnev KPELLY</a>
+    <p class="foot-q" data-i18n="cta.title">Contact</p>
     <a class="big-mail" href="mailto:renarto2005@gmail.com">renarto2005@gmail.com&nbsp;<span class="arr" aria-hidden="true">↗</span></a>
     <div class="foot-row">
       <span>© 2026 Brejnev KPELLY. <span data-i18n="footer.rights">Tous droits réservés.</span></span>
@@ -207,7 +209,6 @@
         <a href="https://www.linkedin.com/in/brejnev-kpelly-991918427" target="_blank" rel="noopener">LinkedIn ↗</a>
         <a href="assets/CV_KPELLY_Brejnev.pdf" download><span data-i18n="hero.cta_cv">Télécharger mon CV</span> ↓</a>
       </span>
-      <span data-i18n="footer.colophon">Composé en Archivo et Newsreader.</span>
       <a href="#top">↑ <span data-i18n="footer.top">Haut de page</span></a>
     </div>
   </div>

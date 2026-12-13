@@ -12,10 +12,10 @@ const translations = {
     "stats.internships": "stages en intelligence artificielle",
     "stats.projects": "projets menés, du prototype à l'application",
     "stats.award": "place à l'Idéathon Sécurité Routière",
-    "about.contact_desc": "Pour un stage, une mission ou une collaboration en IA, écrivez-moi : je serai ravi d'échanger sur votre projet.",
-    "about.contact_cta": "Travaillons ensemble",
+    "about.contact_desc": "Le plus simple est de m'écrire par e-mail. Mon CV est aussi disponible au téléchargement.",
+    "about.contact_cta": "Ouvert aux opportunités",
     "ui.available": "Disponible",
-    "about.beyond": "Au-delà du code",
+    "about.beyond": "Recherche et loisirs",
     "edu1.note": "Diplômé avec la plus haute mention · Soutenance finale : juillet 2026",
     "kind.final": "Projet de fin d'études",
     "kind.personal": "Projet personnel",
@@ -24,10 +24,10 @@ const translations = {
     "m.size": "modèle (au lieu de 13,2 Mo)",
     "m.latency": "par prédiction (au lieu de 210 ms)",
     "m.size_value": "3,3 Mo",
-    "achv3.title": "Ambassadeur IndabaX Bénin 2026 — Atlantique",
+    "achv3.title": "Ambassadeur IndabaX Bénin 2026, Atlantique",
     "achv3.desc": "Sélectionné pour promouvoir l'intelligence artificielle et mobiliser la communauté locale : partage de connaissances et actions de sensibilisation à l'IA dans le département de l'Atlantique.",
-    "achv4.title": "Statut d'Étudiant-Entrepreneur — UAC",
-    "achv4.desc": "Reconnaissance officielle dans le programme d'accompagnement à l'entrepreneuriat étudiant de l'Université d'Abomey-Calavi — niveau 1 : Initiateur.",
+    "achv4.title": "Statut d'Étudiant-Entrepreneur, UAC",
+    "achv4.desc": "Reconnaissance officielle dans le programme d'accompagnement à l'entrepreneuriat étudiant de l'Université d'Abomey-Calavi (niveau 1 : Initiateur).",
     "achv5.title": "Machine Learning Club",
     "achv5.desc": "Participation aux formations techniques et au partage de connaissances en machine learning.",
     "achv.ambassador": "Ambassadeur",
@@ -41,7 +41,7 @@ const translations = {
     "ui.copy": "Copier",
     "ui.copied": "Copié",
     "ui.copy_failed": "Sélectionnez l'adresse",
-    "ui.portrait": "Portrait — Abomey-Calavi, Bénin",
+    "ui.portrait": "Portrait, Abomey-Calavi, Bénin",
     "footer.top": "Haut de page",
     "footer.colophon": "Composé en Archivo et Newsreader.",
     "a11y.skip": "Aller au contenu",
@@ -71,7 +71,7 @@ const translations = {
     "home.experience.title": "Expérience",
     "home.skills.title": "Compétences",
 
-    "cta.title": "Un projet, un stage, une question ? Écrivez-moi.",
+    "cta.title": "Contact",
 
     "exp0.role": "Stagiaire en développement d'agents IA",
     "exp0.org": "PULSIA Group",
@@ -84,7 +84,7 @@ const translations = {
     "skills.lang": "Langues",
 
     "exp1.role": "Stagiaire en IA et analyse de données",
-    "exp1.org": "Ministère de l'Économie et des Finances — Direction des Systèmes d'Information, Cotonou",
+    "exp1.org": "Ministère de l'Économie et des Finances, Direction des Systèmes d'Information, Cotonou",
     "exp1.when": "Mai 2025 – Août 2025",
     "exp1.desc": "Contribution à un système intelligent de gestion des missions officielles ; mise en place d'estimation des coûts, d'analyse de données et d'aide à la décision ; exploration d'approches prédictives pour certains processus administratifs.",
 
@@ -106,7 +106,7 @@ const translations = {
 
     "p.riceguard.title": "RiceGuard",
     "p.riceguard.role": "Détection de maladies du riz par vision par ordinateur",
-    "p.riceguard.desc": "Application Android hors-ligne qui détecte quatre maladies du riz — blast, brûlure bactérienne, tache brune et tungro — à partir d'une photo. Modèle MobileNetV2 entraîné sur 5 754 images, puis quantifié en INT8 : de 13,2 Mo à 3,3 Mo, et de 210 ms à 45 ms d'inférence sur téléphone.",
+    "p.riceguard.desc": "Application Android hors-ligne qui détecte quatre maladies du riz à partir d'une photo : blast, brûlure bactérienne, tache brune et tungro. Modèle MobileNetV2 entraîné sur 5 754 images, puis quantifié en INT8 : de 13,2 Mo à 3,3 Mo, et de 210 ms à 45 ms d'inférence sur téléphone.",
 
     "p.tellme.title": "TellmE",
     "p.tellme.role": "Assistant documentaire par recherche augmentée (RAG)",
@@ -114,7 +114,7 @@ const translations = {
 
     "p.mef.title": "Assistant IA d'orientation",
     "p.mef.role": "Prototype d'orientation des stagiaires (FastAPI)",
-    "p.mef.desc": "Assistant qui oriente les candidats vers les structures adaptées à leur profil, via une API qui fournit des recommandations accompagnées d'explications — avec une attention particulière à la pertinence et à la transparence.",
+    "p.mef.desc": "Assistant qui oriente les candidats vers les structures adaptées à leur profil, via une API qui fournit des recommandations accompagnées d'explications. L'accent est mis sur la pertinence et la transparence des recommandations.",
 
     "p.ayestream.title": "AyeStream",
     "p.ayestream.role": "Marketplace SaaS de vente d'abonnements",
@@ -122,7 +122,7 @@ const translations = {
 
     "p.intrasys.title": "InTraSys",
     "p.intrasys.role": "Feux de signalisation intelligents pour la sécurité routière",
-    "p.intrasys.desc": "Système de feux tricolores intelligents pensé pour fluidifier et sécuriser le trafic. Projet primé — 1ère place à l'Idéathon Sécurité Routière du C3E (UAC).",
+    "p.intrasys.desc": "Système de feux tricolores intelligents pensé pour fluidifier et sécuriser le trafic. Projet primé : 1ère place à l'Idéathon Sécurité Routière du C3E (UAC).",
 
     "p.eurusd.title": "Bot de trading EUR/USD",
     "p.eurusd.status": "En amélioration",
@@ -136,7 +136,7 @@ const translations = {
     "p.other5": "Prédiction du stade d'une maladie rénale chronique",
 
     "blog.page_title": "Blog",
-    "blog.intro": "Des notes sur mes projets et ce que j'apprends en IA — les premiers articles arrivent bientôt.",
+    "blog.intro": "Des notes sur mes projets et sur ce que j'apprends en IA. Les premiers articles arrivent bientôt.",
     "blog.empty.title": "Rien à lire ici pour l'instant",
     "blog.empty.desc": "Cette section accueillera bientôt des retours d'expérience sur mes projets (RiceGuard ainsi que d'autres.) et des notes techniques. Revenez prochainement, ou suivez mon GitHub pour voir ce qui est en cours.",
     "blog.empty.cta": "Voir mon GitHub",
@@ -174,9 +174,9 @@ const translations = {
     "edu5.when": "2014 – 2015",
 
     "achv.winner": "Lauréat",
-    "achv1.title": "Lauréat — Idéathon Sécurité Routière",
+    "achv1.title": "Lauréat de l'Idéathon Sécurité Routière",
     "achv1.desc": "1ère place avec InTraSys, système de feux tricolores intelligents pensé pour fluidifier et sécuriser le trafic. Organisé par le C3E (Centre pour l'Employabilité et l'Entrepreneuriat de l'UAC) dans le cadre de l'Idéathon Sécurité Routière.",
-    "achv2.title": "Hackathon IA 2025 — ASIN",
+    "achv2.title": "Hackathon IA 2025, ASIN",
     "achv2.desc": "Conception d'une plateforme intégrant l'IA pour faciliter l'accès à l'information sur le foncier aux citoyens béninois.",
 
     "footer.rights": "Tous droits réservés.",
@@ -193,10 +193,10 @@ const translations = {
     "stats.internships": "internships in artificial intelligence",
     "stats.projects": "projects carried from prototype to application",
     "stats.award": "place at the Road Safety Ideathon",
-    "about.contact_desc": "For an internship, a freelance project or an AI collaboration, drop me a line — I'd be glad to hear about your project.",
-    "about.contact_cta": "Let's work together",
+    "about.contact_desc": "The easiest way to reach me is by email. My CV is also available to download.",
+    "about.contact_cta": "Open to opportunities",
     "ui.available": "Available",
-    "about.beyond": "Beyond the code",
+    "about.beyond": "Research and interests",
     "edu1.note": "Graduated with Highest Honors · Final defense: July 2026",
     "kind.final": "Final degree project",
     "kind.personal": "Personal project",
@@ -205,10 +205,10 @@ const translations = {
     "m.size": "model (down from 13.2 MB)",
     "m.latency": "per prediction (down from 210 ms)",
     "m.size_value": "3.3 MB",
-    "achv3.title": "IndabaX Benin 2026 Ambassador — Atlantique",
+    "achv3.title": "IndabaX Benin 2026 Ambassador, Atlantique",
     "achv3.desc": "Selected to promote artificial intelligence and engage the local community through knowledge-sharing and AI outreach in the Atlantique department.",
-    "achv4.title": "Student Entrepreneur Status — UAC",
-    "achv4.desc": "Official recognition under the University of Abomey-Calavi's student entrepreneurship programme — Level 1: Initiator.",
+    "achv4.title": "Student Entrepreneur Status, UAC",
+    "achv4.desc": "Official recognition under the University of Abomey-Calavi's student entrepreneurship programme (Level 1: Initiator).",
     "achv5.title": "Machine Learning Club",
     "achv5.desc": "Took part in technical training and knowledge-sharing activities in machine learning.",
     "achv.ambassador": "Ambassador",
@@ -222,7 +222,7 @@ const translations = {
     "ui.copy": "Copy",
     "ui.copied": "Copied",
     "ui.copy_failed": "Select the address",
-    "ui.portrait": "Portrait — Abomey-Calavi, Benin",
+    "ui.portrait": "Portrait, Abomey-Calavi, Benin",
     "footer.top": "Back to top",
     "footer.colophon": "Set in Archivo and Newsreader.",
     "a11y.skip": "Skip to content",
@@ -235,7 +235,7 @@ const translations = {
     "hero.eyebrow": "Portfolio",
     "hero.status": "Open to opportunities",
     "hero.role": "AI Developer & Software Engineer",
-    "hero.intro": "Holder of a Professional Bachelor's degree in Artificial Intelligence from IFRI, I build practical solutions — from the model to the application that ships it. Machine learning, NLP, computer vision, data analysis and prediction.",
+    "hero.intro": "Holder of a Professional Bachelor's degree in Artificial Intelligence from IFRI, I build practical solutions, from the model to the application that ships it. Machine learning, NLP, computer vision, data analysis and prediction.",
     "hero.cta_projects": "View projects",
     "hero.cta_contact": "Get in touch",
     "hero.cta_cv": "Download my CV",
@@ -252,7 +252,7 @@ const translations = {
     "home.experience.title": "Experience",
     "home.skills.title": "Skills",
 
-    "cta.title": "A project, an internship, a question? Write to me.",
+    "cta.title": "Contact",
 
     "exp0.role": "AI Agent Development Intern",
     "exp0.org": "PULSIA Group",
@@ -265,7 +265,7 @@ const translations = {
     "skills.lang": "Languages",
 
     "exp1.role": "AI & Data Analysis Intern",
-    "exp1.org": "Ministry of Economy and Finance — Information Systems Department, Cotonou",
+    "exp1.org": "Ministry of Economy and Finance, Information Systems Department, Cotonou",
     "exp1.when": "May 2025 – Aug 2025",
     "exp1.desc": "Contributed to an intelligent system for managing official assignments; implemented cost estimation, data analysis and decision-support features; explored predictive approaches for selected administrative processes.",
 
@@ -287,7 +287,7 @@ const translations = {
 
     "p.riceguard.title": "RiceGuard",
     "p.riceguard.role": "Rice leaf disease detection via computer vision",
-    "p.riceguard.desc": "An offline Android app that detects four rice diseases — Blast, Bacterial Leaf Blight, Brown Spot and Tungro — from a photo. A MobileNetV2 model trained on 5,754 images, then INT8-quantized: from 13.2 MB to 3.3 MB, and from 210 ms to 45 ms on-device inference.",
+    "p.riceguard.desc": "An offline Android app that detects four rice diseases from a photo: Blast, Bacterial Leaf Blight, Brown Spot and Tungro. A MobileNetV2 model trained on 5,754 images, then INT8-quantized: from 13.2 MB to 3.3 MB, and from 210 ms to 45 ms on-device inference.",
 
     "p.tellme.title": "TellmE",
     "p.tellme.role": "Retrieval-augmented document assistant (RAG)",
@@ -295,7 +295,7 @@ const translations = {
 
     "p.mef.title": "AI Orientation Assistant",
     "p.mef.role": "Intern orientation prototype (FastAPI)",
-    "p.mef.desc": "An assistant that guides applicants toward organisations suited to their profile, through an API that returns recommendations together with explanations — with a focus on relevance and transparency.",
+    "p.mef.desc": "An assistant that guides applicants toward organisations suited to their profile, through an API that returns recommendations together with explanations. The focus is on relevant, transparent recommendations.",
 
     "p.ayestream.title": "AyeStream",
     "p.ayestream.role": "SaaS subscription marketplace",
@@ -303,7 +303,7 @@ const translations = {
 
     "p.intrasys.title": "InTraSys",
     "p.intrasys.role": "Smart traffic lights for road safety",
-    "p.intrasys.desc": "An intelligent traffic-light system designed to ease and secure traffic flow. Award-winning — 1st place at C3E's (UAC) Road Safety Ideathon.",
+    "p.intrasys.desc": "An intelligent traffic-light system designed to ease and secure traffic flow. Award-winning: 1st place at C3E's (UAC) Road Safety Ideathon.",
 
     "p.eurusd.title": "EUR/USD trading bot",
     "p.eurusd.status": "In progress",
@@ -317,7 +317,7 @@ const translations = {
     "p.other5": "Chronic kidney disease stage prediction",
 
     "blog.page_title": "Blog",
-    "blog.intro": "Notes on my projects and what I'm learning in AI — the first posts are coming soon.",
+    "blog.intro": "Notes on my projects and on what I'm learning in AI. The first posts are coming soon.",
     "blog.empty.title": "Nothing to read here yet",
     "blog.empty.desc": "This section will soon host write-ups on my projects (RiceGuard, TellmE...) and technical notes. Check back soon, or follow my GitHub to see what's in progress.",
     "blog.empty.cta": "View my GitHub",
@@ -355,7 +355,7 @@ const translations = {
     "edu5.when": "2014 – 2015",
 
     "achv.winner": "Winner",
-    "achv1.title": "Winner — Road Safety Ideathon",
+    "achv1.title": "Winner of the Road Safety Ideathon",
     "achv1.desc": "1st place with InTraSys, a smart traffic-light system. Organised by C3E (UAC's Centre for Employability and Entrepreneurship).",
     "achv2.title": "ASIN AI Hackathon 2025",
     "achv2.desc": "Designed an AI-powered platform to improve Beninese citizens' access to land-related information.",
@@ -517,23 +517,5 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   });
-
-  // apparition douce au défilement
-  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    const targets = document.querySelectorAll('.block-head, .card, .tl-item, .ledger > li, .stats');
-    targets.forEach(el => {
-      if (el.closest('.opening') && !el.classList.contains('stats')) return;
-      if (el.closest('.about-grid')) return;
-      const sib = el.parentElement ? Array.from(el.parentElement.children) : [];
-      el.style.setProperty('--d', `${Math.min(Math.max(sib.indexOf(el), 0), 3) * 80}ms`);
-      el.classList.add('reveal-init');
-    });
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (e.isIntersecting){ e.target.classList.add('reveal-in'); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal-init').forEach(el => io.observe(el));
-  }
 });
 

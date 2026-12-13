@@ -144,9 +144,27 @@ a:hover{ color:var(--spot); text-decoration-color:currentColor; }
   text-transform:uppercase;
   text-decoration:none;
 }
-.mast-name::before{
+.brand-mark{
+  position:relative;
+  display:inline-grid;
+  place-items:center;
+  width:32px; height:32px;
+  border-radius:7px;
+  background:var(--ink);
+  color:var(--paper);
+  font-family:var(--display);
+  font-stretch:100%;
+  font-size:.74rem;
+  font-weight:700;
+  letter-spacing:.02em;
+  flex-shrink:0;
+}
+.brand-mark::after{
   content:"";
-  width:10px; height:10px;
+  position:absolute;
+  right:4px; bottom:4px;
+  width:5px; height:5px;
+  border-radius:50%;
   background:var(--spot);
 }
 .mast-name:hover{ color:var(--ink); }
@@ -323,9 +341,7 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   margin-right:8px;
   background:var(--spot);
   vertical-align:1px;
-  animation:blink 2.4s steps(1) infinite;
 }
-@keyframes blink{ 50%{ opacity:.25; } }
 .display{
   font-family:var(--display);
   font-stretch:62%;
@@ -418,24 +434,37 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   object-fit:cover;
   object-position:50% 25%;
   filter:grayscale(1) contrast(1.05);
-  transition:transform 1s var(--ease);
 }
-:root:not([data-theme="dark"]) .profile-card img{ mix-blend-mode:multiply; }
-.profile-card:hover img{ transform:scale(1.03); }
-.profile-card .stamp{
+.profile-card .photo::after{
+  content:"";
   position:absolute;
-  left:12px; bottom:12px;
-  padding:6px 10px;
-  background:var(--paper);
-  border:1px solid var(--ink);
-  border-radius:4px;
-  font-family:var(--display);
-  font-size:.7rem;
-  font-weight:600;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  color:var(--ink);
+  inset:auto 0 0 0;
+  height:42%;
+  background:linear-gradient(to top, rgba(10, 9, 7, .7), transparent);
+  pointer-events:none;
 }
+.photo-tag{
+  position:absolute;
+  left:16px; right:16px; bottom:14px;
+  z-index:1;
+  color:#F6F2EA;
+}
+.photo-tag strong{
+  display:block;
+  font-family:var(--display);
+  font-stretch:85%;
+  font-weight:700;
+  font-size:1.15rem;
+  letter-spacing:-.01em;
+}
+.photo-tag span{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  font-size:.88rem;
+  opacity:.85;
+}
+.photo-tag .i{ width:14px; height:14px; }
 .contacts{ padding:4px 8px 0; }
 .contact-row{
   display:flex;
@@ -543,7 +572,7 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   gap:10px;
   margin-bottom:8px;
 }
-.project-card .top .meta{ display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end; }
+.project-card .top .meta{ display:flex; gap:6px; flex-wrap:wrap; }
 .project-card h3{
   font-family:var(--display);
   font-stretch:70%;
@@ -664,9 +693,7 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   letter-spacing:-.01em;
 }
 .tl-item .org{
-  display:flex;
-  align-items:center;
-  gap:8px;
+  display:block;
   margin-top:6px;
   font-style:italic;
   color:var(--ink-2);
@@ -843,6 +870,20 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   color:var(--paper);
   padding:clamp(36px, 5vw, 56px) 0 28px;
 }
+.foot-brand{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:28px;
+  font-family:var(--display);
+  font-stretch:75%;
+  font-weight:800;
+  font-size:1.15rem;
+  text-transform:uppercase;
+  text-decoration:none;
+}
+.foot-brand:hover{ color:var(--paper); }
+.site-footer .brand-mark{ background:var(--paper); color:var(--ink); }
 .site-footer .foot-q{
   font-family:var(--display);
   font-size:.74rem;
@@ -882,18 +923,6 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
 .foot-row a{ text-decoration:none; color:var(--paper); }
 .foot-row a:hover{ color:var(--spot); }
 .foot-links{ display:flex; flex-wrap:wrap; gap:6px 22px; }
-
-/* ---------- Apparition au défilement ---------- */
-.reveal-init{
-  opacity:0;
-  transform:translateY(14px);
-  transition:opacity .6s var(--ease), transform .6s var(--ease);
-  transition-delay:var(--d, 0s);
-}
-.reveal-init.reveal-in{ opacity:1; transform:none; }
-.card.reveal-init.reveal-in{
-  transition:opacity .6s var(--ease) var(--d, 0s), transform .25s var(--ease), box-shadow .25s var(--ease), border-color .2s ease, background-color .3s ease;
-}
 
 /* ---------- Mouvement réduit / impression ---------- */
 @media (prefers-reduced-motion: reduce){
