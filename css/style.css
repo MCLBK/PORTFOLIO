@@ -1001,14 +1001,8 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   border-top:1px solid var(--ink);
   margin-top:4px;
 }
-.eval summary{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  padding:12px 0 4px;
-  cursor:pointer;
-  list-style:none;
+.eval-title{
+  padding:12px 0 0;
   font-family:var(--display);
   font-weight:700;
   font-stretch:80%;
@@ -1016,15 +1010,6 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   letter-spacing:.02em;
   text-transform:uppercase;
 }
-.eval summary::-webkit-details-marker{ display:none; }
-.eval summary::after{
-  content:"+";
-  font-size:1.3rem;
-  line-height:1;
-  color:var(--spot);
-}
-.eval[open] summary::after{ content:"−"; }
-.eval summary:hover span{ text-decoration:underline; text-underline-offset:3px; }
 .eval-grid{
   display:grid;
   grid-template-columns:1.6fr 1fr;
