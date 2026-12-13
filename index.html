@@ -97,17 +97,22 @@
       <li class="card lift project-card featured">
         <div class="top">
           <span class="tile spot"><svg class="i" aria-hidden="true"><use href="#i-leaf"/></svg></span>
-          <span class="meta"><span class="chip">2026</span></span>
+          <span class="meta"><span class="chip" data-i18n="kind.final">Projet de fin d'études</span><span class="chip">2026</span></span>
         </div>
         <h3 data-i18n="p.riceguard.title">RiceGuard</h3>
         <p class="role" data-i18n="p.riceguard.role">Détection de maladies du riz par vision par ordinateur</p>
-        <p class="desc" data-i18n="p.riceguard.desc">Application Android hors-ligne qui identifie les maladies foliaires du riz à partir d'une photo. Un CNN (MobileNetV2, transfert d'apprentissage) atteint 99 % de précision, converti en modèle TFLite de 3,3 Mo pour une inférence en 45 ms sur téléphone.</p>
+        <p class="desc" data-i18n="p.riceguard.desc">Application Android hors-ligne qui identifie les maladies foliaires du riz à partir d'une photo. Modèle MobileNetV2 entraîné sur 5 754 images, puis quantifié en INT8 : de 13,2 Mo à 3,3 Mo, et de 210 ms à 45 ms d'inférence sur téléphone.</p>
+        <ul class="metrics">
+          <li><span class="m-value">99 %</span><span class="m-label" data-i18n="m.accuracy">précision en validation</span></li>
+          <li><span class="m-value" data-i18n="m.size_value">3,3 Mo</span><span class="m-label" data-i18n="m.size">modèle (au lieu de 13,2 Mo)</span></li>
+          <li><span class="m-value">45 ms</span><span class="m-label" data-i18n="m.latency">par prédiction (au lieu de 210 ms)</span></li>
+        </ul>
         <div class="tags"><span>MobileNetV2</span><span>TensorFlow Lite</span><span>React Native</span></div>
       </li>
       <li class="card lift project-card">
         <div class="top">
           <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg></span>
-          <span class="meta"><span class="chip">2026</span></span>
+          <span class="meta"><span class="chip" data-i18n="kind.personal">Projet personnel</span><span class="chip">2026</span></span>
         </div>
         <h3 data-i18n="p.tellme.title">TellmE</h3>
         <p class="role" data-i18n="p.tellme.role">Assistant documentaire par recherche augmentée (RAG)</p>
@@ -171,16 +176,20 @@
     </div>
     <div class="skills-grid">
       <div class="card skill-card">
-        <div class="head"><span class="tile spot"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></span><h3 data-i18n="skills.tech">Techniques</h3></div>
-        <ul class="tags"><li>Python</li><li>Machine Learning</li><li>Deep Learning</li><li>NLP</li><li>Computer Vision</li><li>FastAPI</li><li>Django</li><li>SQL</li><li>MongoDB</li><li>HTML / CSS</li></ul>
+        <div class="head"><span class="tile spot"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg></span><h3 data-i18n="skills.ml">IA & machine learning</h3></div>
+        <ul class="tags"><li>Supervised Learning</li><li>Deep Learning</li><li>Predictive Modeling</li><li>Model Evaluation</li><li>Computer Vision</li><li>NLP</li><li>Image Classification</li><li>Information Retrieval</li></ul>
+      </div>
+      <div class="card skill-card">
+        <div class="head"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></span><h3 data-i18n="skills.frameworks">Frameworks & bibliothèques</h3></div>
+        <ul class="tags"><li>TensorFlow</li><li>TensorFlow Lite</li><li>Scikit-learn</li><li>Pandas</li><li>OpenCV</li><li>Django</li><li>FastAPI</li></ul>
+      </div>
+      <div class="card skill-card">
+        <div class="head"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></span><h3 data-i18n="skills.code">Langages & données</h3></div>
+        <ul class="tags"><li>Python</li><li>SQL</li><li>HTML / CSS</li><li>SQLite</li><li>MongoDB</li></ul>
       </div>
       <div class="card skill-card">
         <div class="head"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg></span><h3 data-i18n="skills.tools">Outils</h3></div>
-        <ul class="tags"><li>Google Colab</li><li>VS Code</li><li>Power BI</li><li>Word / Excel / PowerPoint</li></ul>
-      </div>
-      <div class="card skill-card">
-        <div class="head"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-languages"/></svg></span><h3 data-i18n="skills.lang">Langues</h3></div>
-        <ul class="tags"><li>Français — courant</li><li>Anglais — intermédiaire</li><li>Mina</li><li>Fon</li></ul>
+        <ul class="tags"><li>Google Colab</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>Power BI</li><li>Word / Excel / PowerPoint</li></ul>
       </div>
     </div>
   </div>
