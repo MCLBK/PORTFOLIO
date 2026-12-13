@@ -43,6 +43,8 @@ const translations = {
     "alt.rg_result": "Diagnostic RiceGuard : helminthosporiose détectée sur une feuille de riz",
     "alt.rg_curves": "Courbes de précision et de perte du modèle RiceGuard",
     "alt.rg_matrix": "Matrice de confusion du modèle RiceGuard sur quatre maladies",
+    "alt.tellme": "Illustration : une réponse de TellmE cite le passage exact du document source",
+    "alt.mef": "Illustration : un profil de candidat relié aux structures les plus adaptées, avec un score de pertinence",
     "ui.menu": "Menu",
     "ui.close": "Fermer",
     "ui.first": "1re",
@@ -132,10 +134,6 @@ const translations = {
     "p.intrasys.role": "Feux de signalisation intelligents pour la sécurité routière",
     "p.intrasys.desc": "Système de feux tricolores intelligents pensé pour fluidifier et sécuriser le trafic. Projet primé : 1ère place à l'Idéathon Sécurité Routière du C3E (UAC).",
 
-    "p.eurusd.title": "Bot de trading EUR/USD",
-    "p.eurusd.status": "En amélioration",
-    "p.eurusd.role": "Système algorithmique en Python / MetaTrader 5",
-    "p.eurusd.desc": "Système de trading combinant analyse de structure de marché, score de tendance composite, filtres anti faux-signaux et gestion du risque, affiné par des cycles successifs de backtesting.",
 
     "p.other1": "Système de résumé automatique de texte (NLP)",
     "p.other2": "Optimisation et planification automatique d'examens par modèle algorithmique",
@@ -232,6 +230,8 @@ const translations = {
     "alt.rg_result": "RiceGuard diagnosis: brown spot detected on a rice leaf",
     "alt.rg_curves": "RiceGuard model accuracy and loss curves",
     "alt.rg_matrix": "RiceGuard model confusion matrix across four diseases",
+    "alt.tellme": "Illustration: a TellmE answer cites the exact passage of the source document",
+    "alt.mef": "Illustration: a candidate profile matched to the best-suited organisations, with a relevance score",
     "ui.menu": "Menu",
     "ui.close": "Close",
     "ui.first": "1st",
@@ -321,10 +321,6 @@ const translations = {
     "p.intrasys.role": "Smart traffic lights for road safety",
     "p.intrasys.desc": "An intelligent traffic-light system designed to ease and secure traffic flow. Award-winning: 1st place at C3E's (UAC) Road Safety Ideathon.",
 
-    "p.eurusd.title": "EUR/USD trading bot",
-    "p.eurusd.status": "In progress",
-    "p.eurusd.role": "Algorithmic system in Python / MetaTrader 5",
-    "p.eurusd.desc": "A trading system combining market-structure analysis, a composite trend score, no-trade filters and risk management, refined through successive rounds of backtesting.",
 
     "p.other1": "Automatic text summarisation system (NLP)",
     "p.other2": "Automatic exam scheduling optimisation via an algorithmic model",
