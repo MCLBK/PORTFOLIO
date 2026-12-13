@@ -4,124 +4,169 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>À propos — Brejnev KPELLY</title>
-<link rel="icon" href="data:,">
+<meta name="description" content="Parcours, formation, expérience et compétences de Brejnev KPELLY, développeur IA à Abomey-Calavi, Bénin.">
+<meta name="theme-color" content="#FAFAF9">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
 <link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('bk-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
 
-<header class="site">
-  <div class="shell">
-    <a href="index.html" class="mark"><span class="dot"></span>Brejnev KPELLY</a>
-    <nav class="primary">
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">BK</span><span class="brand-name">Brejnev KPELLY</span></a>
+    <nav class="primary" id="primary-nav" data-i18n-aria="a11y.nav" aria-label="Navigation principale">
       <a href="index.html" data-i18n="nav.home">Accueil</a>
       <a href="projects.html" data-i18n="nav.projects">Projets</a>
       <a href="blog.html" data-i18n="nav.blog">Blog</a>
-      <a href="about.html" data-i18n="nav.about" class="active">À propos</a>
+      <a href="about.html" data-i18n="nav.about">À propos</a>
     </nav>
-    <div class="lang-toggle">
-      <button data-lang="fr">FR</button>
-      <button data-lang="en">EN</button>
+    <div class="header-actions">
+      <div class="lang-toggle" role="group" data-i18n-aria="a11y.lang" aria-label="Langue">
+        <button type="button" data-lang="fr">FR</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <button class="icon-btn theme-toggle" type="button" data-i18n-aria="a11y.theme" aria-label="Changer de thème">
+        <svg class="i i-sun-svg" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="i i-moon-svg" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-i18n-aria="a11y.menu" aria-label="Menu">
+        <svg class="i i-menu-svg" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="i i-close-svg" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
     </div>
   </div>
 </header>
 
-<section style="padding-top:56px;">
+<main id="main">
+
+<section class="page-head">
   <div class="shell">
     <div class="about-hero">
-      <span class="avatar-wrap"><img class="avatar" src="assets\IMG_3068.jpeg" alt="Brejnev KPELLY"></span>
-      <div>
-        <h1 style="font-size:2.4rem;">Brejnev KPELLY</h1>
-        <p class="role" style="font-family:'Fraunces',serif; font-style:italic; color:var(--ink-soft); margin-top:4px;" data-i18n="about.role">Développeur IA</p>
+      <div class="profile-card">
+        <div class="profile-photo">
+          <img src="assets/IMG_3068.jpeg" alt="Brejnev KPELLY" width="784" height="796" fetchpriority="high">
+          <div class="profile-tag">
+            <div>
+              <strong>Brejnev KPELLY</strong>
+              <span><svg class="i" aria-hidden="true"><use href="#i-map-pin"/></svg><span data-i18n="hero.location_value">Abomey-Calavi, Bénin</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-copy">
+        <span class="status-pill"><span class="ping"></span><span data-i18n="hero.status">Ouvert aux opportunités</span></span>
+        <h1>Brejnev KPELLY</h1>
+        <span class="role" data-i18n="about.role">Développeur IA</span>
+        <p data-i18n="about.p1">Je suis titulaire d'une Licence Professionnelle en Intelligence Artificielle obtenue à l'Institut de Formation et de Recherche en Informatique (IFRI), à Abomey-Calavi. Passionné par l'IA et la technologie au sens large, j'utilise mes compétences en développement et en analyse de données pour construire des solutions concrètes et efficaces.</p>
+        <p data-i18n="about.p2">Mon parcours combine formation académique et expériences pratiques : stages en développement IA dans un ministère et dans une entreprise d'investissement, participation à des hackathons, et plusieurs projets personnels menés du prototype jusqu'à la mise en production.</p>
+        <div class="btn-row">
+          <a class="btn primary" href="assets/CV_KPELLY_Brejnev.pdf" download><svg class="i i-down" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="hero.cta_cv">Télécharger mon CV</span></a>
+          <a class="btn" href="#contact"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="hero.cta_contact">Me contacter</span></a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <section>
-  <div class="shell prose">
-    <p data-i18n="about.p1">Je suis titulaire d'une Licence Professionnelle en Intelligence Artificielle obtenue à l'Institut de Formation et de Recherche en Informatique (IFRI), à Abomey-Calavi. Passionné par l'IA et la technologie au sens large, j'utilise mes compétences en développement et en analyse de données pour construire des solutions concrètes et efficaces.</p>
-    <p data-i18n="about.p2">Mon parcours combine formation académique et expériences pratiques : stages en développement IA dans un ministère et dans une entreprise d'investissement, participation à des hackathons, et plusieurs projets personnels menés du prototype jusqu'à la mise en production.</p>
+  <div class="shell">
+    <div class="section-head">
+      <div>
+        <span class="kicker">01</span>
+        <h2 data-i18n="about.education">Formation</h2>
+      </div>
+    </div>
+    <ol class="timeline">
+      <li class="tl-item"><span class="when" data-i18n="edu1.when">2022 – 2025</span>
+        <div class="card"><h3 data-i18n="edu1.title">Licence Professionnelle en Intelligence Artificielle</h3>
+        <span class="org"><svg class="i" aria-hidden="true"><use href="#i-graduation"/></svg><span data-i18n="edu1.org">Institut de Formation et de Recherche en Informatique (IFRI), Abomey-Calavi</span></span></div>
+      </li>
+      <li class="tl-item"><span class="when" data-i18n="edu2.when">2026</span>
+        <div class="card"><h3 data-i18n="edu2.title">Certificats Google (Coursera)</h3>
+        <span class="org"><svg class="i" aria-hidden="true"><use href="#i-certificate"/></svg><span data-i18n="edu2.org">Foundations: Data, Data, Everywhere · Foundations of Digital Marketing and E-commerce</span></span></div>
+      </li>
+      <li class="tl-item"><span class="when" data-i18n="edu3.when">2021 – 2022</span>
+        <div class="card"><h3 data-i18n="edu3.title">Baccalauréat, série D</h3>
+        <span class="org"><svg class="i" aria-hidden="true"><use href="#i-graduation"/></svg><span data-i18n="edu3.org">Collège Catholique Les Hibiscus, Parakou</span></span></div>
+      </li>
+      <li class="tl-item"><span class="when" data-i18n="edu4.when">2018 – 2019</span>
+        <div class="card"><h3 data-i18n="edu4.title">Brevet d'Études du Premier Cycle (BEPC)</h3>
+        <span class="org"><svg class="i" aria-hidden="true"><use href="#i-graduation"/></svg><span data-i18n="edu4.org">Collège Catholique Les Hibiscus, Parakou</span></span></div>
+      </li>
+      <li class="tl-item"><span class="when" data-i18n="edu5.when">2014 – 2015</span>
+        <div class="card"><h3 data-i18n="edu5.title">Certificat d'Études Primaires (CEP)</h3>
+        <span class="org"><svg class="i" aria-hidden="true"><use href="#i-graduation"/></svg><span data-i18n="edu5.org">École Primaire Catholique St Joseph d'Alaga, Parakou</span></span></div>
+      </li>
+    </ol>
   </div>
 </section>
 
 <section>
   <div class="shell">
-    <div class="section-head"><h2 data-i18n="about.education">Formation</h2></div>
-    <ul class="entry-list">
-      <li class="entry"><span class="when" data-i18n="edu1.when">2022 – 2025</span>
-        <div><h3 data-i18n="edu1.title">Licence Professionnelle en Intelligence Artificielle</h3>
-        <span class="role" data-i18n="edu1.org">Institut de Formation et de Recherche en Informatique (IFRI), Abomey-Calavi</span></div>
-      </li>
-      <li class="entry"><span class="when" data-i18n="edu2.when">2026</span>
-        <div><h3 data-i18n="edu2.title">Certificats Google (Coursera)</h3>
-        <span class="role" data-i18n="edu2.org">Foundations: Data, Data, Everywhere · Foundations of Digital Marketing and E-commerce</span></div>
-      </li>
-      <li class="entry"><span class="when" data-i18n="edu3.when">2021 – 2022</span>
-        <div><h3 data-i18n="edu3.title">Baccalauréat, série D</h3>
-        <span class="role" data-i18n="edu3.org">Collège Catholique Les Hibiscus, Parakou</span></div>
-      </li>
-      <li class="entry"><span class="when" data-i18n="edu4.when">2018 – 2019</span>
-        <div><h3 data-i18n="edu4.title">Brevet d'Études du Premier Cycle (BEPC)</h3>
-        <span class="role" data-i18n="edu4.org">Collège Catholique Les Hibiscus, Parakou</span></div>
-      </li>
-      <li class="entry"><span class="when" data-i18n="edu5.when">2014 – 2015</span>
-        <div><h3 data-i18n="edu5.title">Certificat d'Études Primaires (CEP)</h3>
-        <span class="role" data-i18n="edu5.org">École Primaire Catholique St Joseph d'Alaga, Parakou</span></div>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section>
-  <div class="shell">
-    <div class="section-head"><h2 data-i18n="about.experience">Expérience professionnelle</h2></div>
-    <ul class="entry-list">
-
-      <li class="entry">
+    <div class="section-head">
+      <div>
+        <span class="kicker">02</span>
+        <h2 data-i18n="about.experience">Expérience professionnelle</h2>
+      </div>
+    </div>
+    <ol class="timeline">
+      <li class="tl-item">
         <span class="when" data-i18n="exp0.when">2026</span>
-        <div>
+        <div class="card">
           <h3 data-i18n="exp0.role">Stagiaire en développement d'agents IA</h3>
-          <span class="role" data-i18n="exp0.org">PULSIA Group</span>
+          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp0.org">PULSIA Group</span></span>
           <p data-i18n="exp0.desc">Développement d'un agent IA dédié à la réservation de voyages.</p>
         </div>
       </li>
-      <li class="entry">
+      <li class="tl-item">
         <span class="when" data-i18n="exp1.when">Mai 2025 – Août 2025</span>
-        <div>
+        <div class="card">
           <h3 data-i18n="exp1.role">Stagiaire Développeur IA</h3>
-          <span class="role" data-i18n="exp1.org">Ministère de l'Économie et des Finances, Cotonou</span>
+          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp1.org">Ministère de l'Économie et des Finances, Cotonou</span></span>
           <p data-i18n="exp1.desc">Développement d'un système intelligent de gestion des missions officielles ; analyse et modélisation de données pour l'optimisation budgétaire ; intégration d'outils de prédiction des coûts en appui à la décision.</p>
         </div>
       </li>
-      <li class="entry">
+      <li class="tl-item">
         <span class="when" data-i18n="exp2.when">Août 2024 – Septembre 2024</span>
-        <div>
+        <div class="card">
           <h3 data-i18n="exp2.role">Stagiaire Développeur IA</h3>
-          <span class="role" data-i18n="exp2.org">Holding Bourjon Investment, Cotonou</span>
+          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp2.org">Holding Bourjon Investment, Cotonou</span></span>
           <p data-i18n="exp2.desc">Contribution à un chatbot intelligent pour une application de mentorat ; création d'une application de traitement automatique de factures ; entraînement d'un modèle de prédiction.</p>
         </div>
       </li>
-    </ul>
+    </ol>
   </div>
 </section>
 
 <section>
   <div class="shell">
-    <div class="section-head"><h2 data-i18n="about.skills">Compétences</h2></div>
+    <div class="section-head">
+      <div>
+        <span class="kicker">03</span>
+        <h2 data-i18n="about.skills">Compétences</h2>
+      </div>
+    </div>
     <div class="skills-grid">
-      <div>
-        <h4 data-i18n="skills.tech">Techniques</h4>
+      <div class="card skill-card">
+        <div class="skill-head"><span class="icon-tile accent" aria-hidden="true"><svg class="i"><use href="#i-code"/></svg></span><h3 data-i18n="skills.tech">Techniques</h3></div>
         <ul><li>Python</li><li>Machine Learning</li><li>Deep Learning</li><li>NLP</li><li>Computer Vision</li><li>FastAPI</li><li>Django</li><li>SQL</li><li>MongoDB</li><li>HTML / CSS</li></ul>
-      <div>
-        <h4 data-i18n="skills.tools">Outils</h4>
+      </div>
+      <div class="card skill-card">
+        <div class="skill-head"><span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-wrench"/></svg></span><h3 data-i18n="skills.tools">Outils</h3></div>
         <ul><li>Google Colab</li><li>VS Code</li><li>Power BI</li><li>Word / Excel / PowerPoint</li></ul>
       </div>
-      <div>
-        <h4 data-i18n="skills.soft">Savoir-être</h4>
+      <div class="card skill-card">
+        <div class="skill-head"><span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-users"/></svg></span><h3 data-i18n="skills.soft">Savoir-être</h3></div>
         <ul><li>Analyse &amp; résolution de problèmes</li><li>Autonomie</li><li>Travail en équipe</li></ul>
       </div>
-      <div>
-        <h4 data-i18n="skills.lang">Langues</h4>
+      <div class="card skill-card">
+        <div class="skill-head"><span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-languages"/></svg></span><h3 data-i18n="skills.lang">Langues</h3></div>
         <ul><li>Français — courant</li><li>Anglais — intermédiaire</li><li>Mina</li><li>Fon</li></ul>
       </div>
     </div>
@@ -130,21 +175,28 @@
 
 <section>
   <div class="shell">
-    <div class="section-head"><h2 data-i18n="about.achievements">Participations &amp; distinctions</h2></div>
+    <div class="section-head">
+      <div>
+        <span class="kicker">04</span>
+        <h2 data-i18n="about.achievements">Participations &amp; distinctions</h2>
+      </div>
+    </div>
     <div class="achv">
-      <div class="achv-item">
-        <span class="badge">★</span>
-        <div>
-          <h4 data-i18n="achv1.title">Lauréat — Idéathon Sécurité Routière</h4>
-          <p data-i18n="achv1.desc">1ère place avec InTraSys, un système de feux tricolores intelligents. Organisé par le C3E (Centre pour l'Employabilité et l'Entrepreneuriat de l'UAC).</p>
+      <div class="card achv-item winner">
+        <div class="achv-top">
+          <span class="icon-tile gold" aria-hidden="true"><svg class="i"><use href="#i-trophy"/></svg></span>
+          <span class="chip gold"><span class="dot"></span><span data-i18n="achv.winner">Lauréat</span></span>
         </div>
+        <h3 data-i18n="achv1.title">Lauréat — Idéathon Sécurité Routière</h3>
+        <p data-i18n="achv1.desc">1ère place avec InTraSys, un système de feux tricolores intelligents. Organisé par le C3E (Centre pour l'Employabilité et l'Entrepreneuriat de l'UAC).</p>
       </div>
-      <div class="achv-item">
-        <span class="badge">★</span>
-        <div>
-          <h4 data-i18n="achv2.title">Hackathon IA 2025 — ASIN</h4>
-          <p data-i18n="achv2.desc">Conception d'une plateforme intégrant l'IA pour faciliter l'accès à l'information sur le foncier aux citoyens béninois.</p>
+      <div class="card achv-item">
+        <div class="achv-top">
+          <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-award"/></svg></span>
+          <span class="chip mono">2025</span>
         </div>
+        <h3 data-i18n="achv2.title">Hackathon IA 2025 — ASIN</h3>
+        <p data-i18n="achv2.desc">Conception d'une plateforme intégrant l'IA pour faciliter l'accès à l'information sur le foncier aux citoyens béninois.</p>
       </div>
     </div>
   </div>
@@ -152,50 +204,111 @@
 
 <section>
   <div class="shell">
-    <div class="section-head"><h2 data-i18n="about.research">Intérêts de recherche</h2></div>
-    <p data-i18n="about.research_value">Machine Learning fiable, évaluation des modèles, robustesse des systèmes d'apprentissage, interprétabilité et IA responsable.</p>
-  </div>
-</section>
-  
-<section>
-  <div class="shell">
-    <div class="section-head"><h2 data-i18n="about.interests">Centres d'intérêt</h2></div>
-    <p data-i18n="about.interests_value">Musique, sport, lecture.</p>
-  </div>
-</section>
-
-<section id="contact" style="border-bottom:none;">
-  <div class="shell">
-    <div class="hero-panel" style="max-width:420px;">
-      <dl>
-        <dt data-i18n="hero.email">Email</dt>
-        <dd><a href="mailto:renarto2005@gmail.com">renarto2005@gmail.com</a></dd>
-        <dt data-i18n="hero.phone">Téléphone</dt>
-        <dd><a href="tel:+22901961114">+229 01 96 11 14 06</a></dd>
-        <dt data-i18n="hero.location">Localisation</dt>
-        <dd data-i18n="hero.location_value">Abomey-Calavi, Bénin</dd>
-        <dt data-i18n="hero.github">GitHub</dt>
-        <dd><a href="https://github.com/MCLBK" target="_blank" rel="noopener">github.com/MCLBK</a></dd>
-        <dt data-i18n="hero.linkedin">LinkedIn</dt>
-        <dd><a href="https://www.linkedin.com/in/brejnev-kpelly-991918427" target="_blank" rel="noopener">in/brejnev-kpelly</a></dd>
-      </dl>
-      <div class="hero-cta" style="margin-top:18px;">
-        <a class="btn primary" href="assets/CV_KPELLY_Brejnev.pdf" download data-i18n="hero.cta_cv">Télécharger mon CV</a>
+    <div class="section-head">
+      <div>
+        <span class="kicker">05</span>
+        <h2 data-i18n="about.beyond">Au-delà du code</h2>
+      </div>
+    </div>
+    <div class="split">
+      <div class="card info-card">
+        <span class="icon-tile accent" aria-hidden="true"><svg class="i"><use href="#i-flask"/></svg></span>
+        <h3 data-i18n="about.research">Intérêts de recherche</h3>
+        <p data-i18n="about.research_value">Machine Learning fiable, évaluation des modèles, robustesse des systèmes d'apprentissage, interprétabilité et IA responsable.</p>
+      </div>
+      <div class="card info-card">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-heart"/></svg></span>
+        <h3 data-i18n="about.interests">Centres d'intérêt</h3>
+        <p data-i18n="about.interests_value">Musique, sport, lecture.</p>
       </div>
     </div>
   </div>
 </section>
 
-<div class="marquee"><div class="marquee-track">
+<section id="contact">
+  <div class="shell">
+    <div class="card contact-card">
+      <div>
+        <span class="chip accent mono"><span class="dot"></span><span data-i18n="about.contact_kicker">Contact</span></span>
+        <h2 data-i18n="about.contact_title">Travaillons ensemble</h2>
+        <p data-i18n="about.contact_desc">Pour un stage, une mission ou une collaboration en IA, écrivez-moi : je serai ravi d'échanger sur votre projet.</p>
+        <div class="btn-row">
+          <a class="btn primary" href="mailto:renarto2005@gmail.com"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="cta.email">Écrire un e-mail</span></a>
+          <a class="btn" href="assets/CV_KPELLY_Brejnev.pdf" download><svg class="i i-down" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="hero.cta_cv">Télécharger mon CV</span></a>
+        </div>
+      </div>
+      <div class="contact-list">
+        <div class="contact-row">
+          <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-mail"/></svg></span>
+          <dl><dt data-i18n="hero.email">Email</dt><dd><a href="mailto:renarto2005@gmail.com">renarto2005@gmail.com</a></dd></dl>
+          <button class="icon-btn row-action copy-btn" type="button" data-copy="renarto2005@gmail.com" data-i18n-aria="a11y.copy" aria-label="Copier l'adresse e-mail">
+            <svg class="i i-copy-svg" aria-hidden="true"><use href="#i-copy"/></svg>
+            <svg class="i i-check-svg" aria-hidden="true"><use href="#i-check"/></svg>
+          </button>
+        </div>
+        <div class="contact-row">
+          <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-phone"/></svg></span>
+          <dl><dt data-i18n="hero.phone">Téléphone</dt><dd><a href="tel:+2290196111406">+229 01 96 11 14 06</a></dd></dl>
+        </div>
+        <div class="contact-row">
+          <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-map-pin"/></svg></span>
+          <dl><dt data-i18n="hero.location">Localisation</dt><dd data-i18n="hero.location_value">Abomey-Calavi, Bénin</dd></dl>
+        </div>
+        <div class="contact-row">
+          <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-github"/></svg></span>
+          <dl><dt data-i18n="hero.github">GitHub</dt><dd><a href="https://github.com/MCLBK" target="_blank" rel="noopener">github.com/MCLBK</a></dd></dl>
+          <a class="icon-btn row-action" href="https://github.com/MCLBK" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </div>
+        <div class="contact-row">
+          <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-linkedin"/></svg></span>
+          <dl><dt data-i18n="hero.linkedin">LinkedIn</dt><dd><a href="https://www.linkedin.com/in/brejnev-kpelly-991918427" target="_blank" rel="noopener">in/brejnev-kpelly</a></dd></dl>
+          <a class="icon-btn row-action" href="https://www.linkedin.com/in/brejnev-kpelly-991918427" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
   <span>Python</span><span>Machine Learning</span><span>NLP</span><span>Computer Vision</span><span>Next.js</span><span>TensorFlow</span><span>React Native</span><span>SQL</span>
   <span>Python</span><span>Machine Learning</span><span>NLP</span><span>Computer Vision</span><span>Next.js</span><span>TensorFlow</span><span>React Native</span><span>SQL</span>
 </div></div>
+
 <footer class="site">
   <div class="shell">
-    <span>© 2026 Brejnev KPELLY. <span data-i18n="footer.rights">Tous droits réservés.</span></span>
-    <span><a href="https://github.com/MCLBK" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/brejnev-kpelly-991918427" target="_blank" rel="noopener">LinkedIn</a></span>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">BK</span><span class="brand-name">Brejnev KPELLY</span></a>
+        <p data-i18n="footer.tagline">Développeur IA — du modèle à l'application qui l'embarque.</p>
+      </div>
+      <div class="footer-col">
+        <h2 data-i18n="footer.nav">Navigation</h2>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
+          <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 data-i18n="footer.contact">Contact</h2>
+        <ul>
+          <li><a href="mailto:renarto2005@gmail.com"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="hero.email">Email</span></a></li>
+          <li><a href="https://github.com/MCLBK" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/brejnev-kpelly-991918427" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Brejnev KPELLY. <span data-i18n="footer.rights">Tous droits réservés.</span></span>
+      <span data-i18n="footer.built">Site conçu et développé personnellement.</span>
+    </div>
   </div>
 </footer>
+
+<button class="icon-btn to-top" type="button" data-i18n-aria="a11y.top" aria-label="Retour en haut"><svg class="i" aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
 
 <script src="js/main.js"></script>
 </body>
