@@ -194,6 +194,8 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
 .tool{ color:var(--ink-2); }
 .tool:hover{ color:var(--spot); }
 .theme-toggle{ font-size:1rem; line-height:1; letter-spacing:0; }
+.music-toggle{ font-size:1.05rem; line-height:1; letter-spacing:0; padding-bottom:2px; border-bottom:2px solid transparent; }
+.music-toggle.on{ color:var(--spot); border-bottom-color:var(--spot); }
 .menu-toggle{ display:none; }
 
 @media (max-width:860px){
@@ -1038,3 +1040,10 @@ nav.primary a.active{ color:var(--ink); border-bottom-color:var(--spot); }
   box-shadow:4px 4px 0 var(--rule);
 }
 .shots.window:focus-visible{ outline:2px solid var(--spot); outline-offset:-4px; }
+
+/* petit écran : le nom reste sur une ligne malgré le bouton musique */
+.mast-name{ white-space:nowrap; }
+@media (max-width:420px){
+  .mast-name{ font-size:1rem; gap:8px; }
+  .mast-tools{ gap:13px; }
+}
