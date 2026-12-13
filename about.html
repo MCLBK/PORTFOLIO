@@ -43,18 +43,20 @@
     <p class="dateline"><span data-i18n="hero.eyebrow">Portfolio</span><span>Brejnev KPELLY</span></p>
     <h1 data-i18n="about.page_title">À propos</h1>
     <div class="about-grid">
-    <figure class="portrait">
-      <img src="assets/IMG_3068.jpeg" alt="Brejnev KPELLY" width="784" height="796">
-      <figcaption data-i18n="ui.portrait">Portrait — Abomey-Calavi, Bénin</figcaption>
-    </figure>
+    <aside class="card profile-card">
+      <div class="photo">
+        <img src="assets/IMG_3068.jpeg" alt="Brejnev KPELLY" width="784" height="796">
+        <span class="stamp" data-i18n="hero.location_value">Abomey-Calavi, Bénin</span>
+      </div>
+    </aside>
       <div>
         <p class="role-line" data-i18n="about.role">Développeur IA</p>
         <p class="lede dropcap" data-i18n="about.p1">Je suis titulaire d'une Licence Professionnelle en Intelligence Artificielle obtenue à l'Institut de Formation et de Recherche en Informatique (IFRI), à Abomey-Calavi. Passionné par l'IA et la technologie au sens large, j'utilise mes compétences en développement et en analyse de données pour construire des solutions concrètes et efficaces.</p>
         <p class="lede" data-i18n="about.p2">Mon parcours combine formation académique et expériences pratiques : stages en développement IA dans un ministère et dans une entreprise d'investissement, participation à des hackathons, et plusieurs projets personnels menés du prototype jusqu'à la mise en production.</p>
-      <ul class="actions">
-        <li><a href="assets/CV_KPELLY_Brejnev.pdf" download><span data-i18n="hero.cta_cv">Télécharger mon CV</span><span class="arr" aria-hidden="true">↓</span></a></li>
-        <li><a href="#contact"><span data-i18n="hero.cta_contact">Me contacter</span><span class="arr" aria-hidden="true">→</span></a></li>
-      </ul>
+        <div class="btn-row">
+          <a class="btn primary" href="assets/CV_KPELLY_Brejnev.pdf" download><span data-i18n="hero.cta_cv">Télécharger mon CV</span><span class="arr" aria-hidden="true">↓</span></a>
+          <a class="btn" href="#contact"><span data-i18n="hero.cta_contact">Me contacter</span><span class="arr" aria-hidden="true">→</span></a>
+        </div>
       </div>
     </div>
   </div>
@@ -63,7 +65,7 @@
 <section class="block">
   <div class="wrap">
     <div class="block-head">
-      <h2 data-i18n="about.education">Formation</h2>
+      <h2><span class="n">01</span><span data-i18n="about.education">Formation</span></h2>
     </div>
     <ol class="ledger">
       <li>
@@ -108,32 +110,32 @@
 <section class="block">
   <div class="wrap">
     <div class="block-head">
-      <h2 data-i18n="about.experience">Expérience professionnelle</h2>
+      <h2><span class="n">02</span><span data-i18n="about.experience">Expérience professionnelle</span></h2>
     </div>
-    <ol class="ledger">
-      <li>
+    <ol class="timeline">
+      <li class="tl-item">
         <span class="when" data-i18n="exp0.when">2026</span>
-        <div>
+        <div class="card">
           <h3 data-i18n="exp0.role">Stagiaire en développement d'agents IA</h3>
-          <span class="org" data-i18n="exp0.org">PULSIA Group</span>
+          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp0.org">PULSIA Group</span></span>
+          <p data-i18n="exp0.desc">Développement d'un agent IA dédié à la réservation de voyages.</p>
         </div>
-        <p data-i18n="exp0.desc">Développement d'un agent IA dédié à la réservation de voyages.</p>
       </li>
-      <li>
+      <li class="tl-item">
         <span class="when" data-i18n="exp1.when">Mai 2025 – Août 2025</span>
-        <div>
+        <div class="card">
           <h3 data-i18n="exp1.role">Stagiaire Développeur IA</h3>
-          <span class="org" data-i18n="exp1.org">Ministère de l'Économie et des Finances, Cotonou</span>
+          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp1.org">Ministère de l'Économie et des Finances, Cotonou</span></span>
+          <p data-i18n="exp1.desc">Développement d'un système intelligent de gestion des missions officielles ; analyse et modélisation de données pour l'optimisation budgétaire ; intégration d'outils de prédiction des coûts en appui à la décision.</p>
         </div>
-        <p data-i18n="exp1.desc">Développement d'un système intelligent de gestion des missions officielles ; analyse et modélisation de données pour l'optimisation budgétaire ; intégration d'outils de prédiction des coûts en appui à la décision.</p>
       </li>
-      <li>
+      <li class="tl-item">
         <span class="when" data-i18n="exp2.when">Août 2024 – Septembre 2024</span>
-        <div>
+        <div class="card">
           <h3 data-i18n="exp2.role">Stagiaire Développeur IA</h3>
-          <span class="org" data-i18n="exp2.org">Holding Bourjon Investment, Cotonou</span>
+          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp2.org">Holding Bourjon Investment, Cotonou</span></span>
+          <p data-i18n="exp2.desc">Contribution à un chatbot intelligent pour une application de mentorat ; création d'une application de traitement automatique de factures ; entraînement d'un modèle de prédiction.</p>
         </div>
-        <p data-i18n="exp2.desc">Contribution à un chatbot intelligent pour une application de mentorat ; création d'une application de traitement automatique de factures ; entraînement d'un modèle de prédiction.</p>
       </li>
     </ol>
   </div>
@@ -142,24 +144,24 @@
 <section class="block">
   <div class="wrap">
     <div class="block-head">
-      <h2 data-i18n="about.skills">Compétences</h2>
+      <h2><span class="n">03</span><span data-i18n="about.skills">Compétences</span></h2>
     </div>
-    <div class="skills">
-      <div>
-        <h3 class="label" data-i18n="skills.tech">Techniques</h3>
-        <ul><li>Python</li><li>Machine Learning</li><li>Deep Learning</li><li>NLP</li><li>Computer Vision</li><li>FastAPI</li><li>Django</li><li>SQL</li><li>MongoDB</li><li>HTML / CSS</li></ul>
+    <div class="skills-grid">
+      <div class="card skill-card">
+        <div class="head"><span class="tile spot"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></span><h3 data-i18n="skills.tech">Techniques</h3></div>
+        <ul class="tags"><li>Python</li><li>Machine Learning</li><li>Deep Learning</li><li>NLP</li><li>Computer Vision</li><li>FastAPI</li><li>Django</li><li>SQL</li><li>MongoDB</li><li>HTML / CSS</li></ul>
       </div>
-      <div>
-        <h3 class="label" data-i18n="skills.tools">Outils</h3>
-        <ul><li>Google Colab</li><li>VS Code</li><li>Power BI</li><li>Word / Excel / PowerPoint</li></ul>
+      <div class="card skill-card">
+        <div class="head"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg></span><h3 data-i18n="skills.tools">Outils</h3></div>
+        <ul class="tags"><li>Google Colab</li><li>VS Code</li><li>Power BI</li><li>Word / Excel / PowerPoint</li></ul>
       </div>
-      <div>
-        <h3 class="label" data-i18n="skills.soft">Savoir-être</h3>
-        <ul><li>Analyse &amp; résolution de problèmes</li><li>Autonomie</li><li>Travail en équipe</li></ul>
+      <div class="card skill-card">
+        <div class="head"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span><h3 data-i18n="skills.soft">Savoir-être</h3></div>
+        <ul class="tags"><li>Analyse &amp; résolution de problèmes</li><li>Autonomie</li><li>Travail en équipe</li></ul>
       </div>
-      <div>
-        <h3 class="label" data-i18n="skills.lang">Langues</h3>
-        <ul><li>Français — courant</li><li>Anglais — intermédiaire</li><li>Mina</li><li>Fon</li></ul>
+      <div class="card skill-card">
+        <div class="head"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-languages"/></svg></span><h3 data-i18n="skills.lang">Langues</h3></div>
+        <ul class="tags"><li>Français — courant</li><li>Anglais — intermédiaire</li><li>Mina</li><li>Fon</li></ul>
       </div>
     </div>
   </div>
@@ -168,37 +170,46 @@
 <section class="block">
   <div class="wrap">
     <div class="block-head">
-      <h2 data-i18n="about.achievements">Participations &amp; distinctions</h2>
+      <h2><span class="n">04</span><span data-i18n="about.achievements">Participations &amp; distinctions</span></h2>
     </div>
-    <ol class="ledger">
-      <li>
-        <span class="when big-when" data-i18n="ui.first">1re</span>
-        <div>
-          <span class="prize" data-i18n="achv.winner">Lauréat</span>
-          <h3 data-i18n="achv1.title">Lauréat — Idéathon Sécurité Routière</h3>
+    <div class="achv">
+      <div class="card lift achv-card winner">
+        <div class="top">
+          <span class="rank" data-i18n="ui.first">1re</span>
+          <span class="tile spot"><svg class="i" aria-hidden="true"><use href="#i-trophy"/></svg></span>
         </div>
+        <span class="chip spot" style="align-self:flex-start" data-i18n="achv.winner">Lauréat</span>
+        <h3 data-i18n="achv1.title">Lauréat — Idéathon Sécurité Routière</h3>
         <p data-i18n="achv1.desc">1ère place avec InTraSys, un système de feux tricolores intelligents. Organisé par le C3E (Centre pour l'Employabilité et l'Entrepreneuriat de l'UAC).</p>
-      </li>
-      <li>
-        <span class="when">2025</span>
-        <div>
-          <h3 data-i18n="achv2.title">Hackathon IA 2025 — ASIN</h3>
+      </div>
+      <div class="card lift achv-card">
+        <div class="top">
+          <span class="chip">2025</span>
+          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-award"/></svg></span>
         </div>
+        <h3 data-i18n="achv2.title">Hackathon IA 2025 — ASIN</h3>
         <p data-i18n="achv2.desc">Conception d'une plateforme intégrant l'IA pour faciliter l'accès à l'information sur le foncier aux citoyens béninois.</p>
-      </li>
-    </ol>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="block">
-  <div class="wrap two-col">
-    <div>
-      <div class="block-head"><h2 data-i18n="about.research">Intérêts de recherche</h2></div>
-      <p data-i18n="about.research_value">Machine Learning fiable, évaluation des modèles, robustesse des systèmes d'apprentissage, interprétabilité et IA responsable.</p>
+  <div class="wrap">
+    <div class="block-head">
+      <h2><span class="n">05</span><span data-i18n="about.beyond">Au-delà du code</span></h2>
     </div>
-    <div>
-      <div class="block-head"><h2 data-i18n="about.interests">Centres d'intérêt</h2></div>
-      <p data-i18n="about.interests_value">Musique, sport, lecture.</p>
+    <div class="split">
+      <div class="card lift info-card">
+        <span class="tile spot"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg></span>
+        <h3 data-i18n="about.research">Intérêts de recherche</h3>
+        <p data-i18n="about.research_value">Machine Learning fiable, évaluation des modèles, robustesse des systèmes d'apprentissage, interprétabilité et IA responsable.</p>
+      </div>
+      <div class="card lift info-card">
+        <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></span>
+        <h3 data-i18n="about.interests">Centres d'intérêt</h3>
+        <p data-i18n="about.interests_value">Musique, sport, lecture.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -206,23 +217,50 @@
 <section class="block" id="contact">
   <div class="wrap">
     <div class="block-head">
-      <h2 data-i18n="about.contact_title">Coordonnées</h2>
+      <h2><span class="n">06</span><span data-i18n="about.contact_title">Coordonnées</span></h2>
     </div>
-    <dl class="contact-table">
-      <div><dt class="label" data-i18n="hero.email">Email</dt><dd><a href="mailto:renarto2005@gmail.com">renarto2005@gmail.com</a> <button class="copy-btn" type="button" data-copy="renarto2005@gmail.com" data-i18n="ui.copy" data-i18n-aria="a11y.copy" aria-label="Copier l'adresse e-mail">Copier</button></dd></div>
-      <div><dt class="label" data-i18n="hero.phone">Téléphone</dt><dd><a href="tel:+2290196111406">+229 01 96 11 14 06</a></dd></div>
-      <div><dt class="label" data-i18n="hero.location">Localisation</dt><dd data-i18n="hero.location_value">Abomey-Calavi, Bénin</dd></div>
-      <div><dt class="label" data-i18n="hero.github">GitHub</dt><dd><a href="https://github.com/MCLBK" target="_blank" rel="noopener">github.com/MCLBK</a></dd></div>
-      <div><dt class="label" data-i18n="hero.linkedin">LinkedIn</dt><dd><a href="https://www.linkedin.com/in/brejnev-kpelly-991918427" target="_blank" rel="noopener">in/brejnev-kpelly</a></dd></div>
-      <div><dt class="label">CV</dt><dd><a href="assets/CV_KPELLY_Brejnev.pdf" download><span data-i18n="hero.cta_cv">Télécharger mon CV</span> ↓</a></dd></div>
-    </dl>
+    <div class="card contact-card">
+      <div>
+        <h3 data-i18n="about.contact_cta">Travaillons ensemble</h3>
+        <p data-i18n="about.contact_desc">Pour un stage, une mission ou une collaboration en IA, écrivez-moi : je serai ravi d'échanger sur votre projet.</p>
+        <div class="btn-row">
+          <a class="btn primary" href="mailto:renarto2005@gmail.com"><span data-i18n="hero.cta_contact">Me contacter</span><span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn" href="assets/CV_KPELLY_Brejnev.pdf" download><span data-i18n="hero.cta_cv">Télécharger mon CV</span><span class="arr" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="contacts">
+        <div class="contact-row">
+          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span>
+          <dl><dt class="label" data-i18n="hero.email">Email</dt><dd><a href="mailto:renarto2005@gmail.com">renarto2005@gmail.com</a></dd></dl>
+          <button class="copy-btn" type="button" data-copy="renarto2005@gmail.com" data-i18n="ui.copy" data-i18n-aria="a11y.copy" aria-label="Copier l'adresse e-mail">Copier</button>
+        </div>
+        <div class="contact-row">
+          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>
+          <dl><dt class="label" data-i18n="hero.phone">Téléphone</dt><dd><a href="tel:+2290196111406">+229 01 96 11 14 06</a></dd></dl>
+        </div>
+        <div class="contact-row">
+          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-map-pin"/></svg></span>
+          <dl><dt class="label" data-i18n="hero.location">Localisation</dt><dd data-i18n="hero.location_value">Abomey-Calavi, Bénin</dd></dl>
+        </div>
+        <div class="contact-row">
+          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></span>
+          <dl><dt class="label" data-i18n="hero.github">GitHub</dt><dd><a href="https://github.com/MCLBK" target="_blank" rel="noopener">github.com/MCLBK</a></dd></dl>
+          <a class="row-link" href="https://github.com/MCLBK" target="_blank" rel="noopener" aria-label="GitHub">↗</a>
+        </div>
+        <div class="contact-row">
+          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></span>
+          <dl><dt class="label" data-i18n="hero.linkedin">LinkedIn</dt><dd><a href="https://www.linkedin.com/in/brejnev-kpelly-991918427" target="_blank" rel="noopener">in/brejnev-kpelly</a></dd></dl>
+          <a class="row-link" href="https://www.linkedin.com/in/brejnev-kpelly-991918427" target="_blank" rel="noopener" aria-label="LinkedIn">↗</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="label foot-q" data-i18n="cta.title">Un projet, un stage, une question ? Écrivez-moi.</p>
+    <p class="foot-q" data-i18n="cta.title">Un projet, un stage, une question ? Écrivez-moi.</p>
     <a class="big-mail" href="mailto:renarto2005@gmail.com">renarto2005@gmail.com&nbsp;<span class="arr" aria-hidden="true">↗</span></a>
     <div class="foot-row">
       <span>© 2026 Brejnev KPELLY. <span data-i18n="footer.rights">Tous droits réservés.</span></span>

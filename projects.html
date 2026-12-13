@@ -49,51 +49,48 @@
 <section class="block">
   <div class="wrap">
     <div class="block-head">
-      <h2 data-i18n="projects.featured">Projets phares</h2>
+      <h2><span class="n">01</span><span data-i18n="projects.featured">Projets phares</span></h2>
     </div>
-    <ol class="index">
-      <li>
-        <span class="ix-year">2026</span>
-        <div>
-          <h3 class="ix-title" data-i18n="p.riceguard.title">RiceGuard</h3>
-          <p class="ix-role" data-i18n="p.riceguard.role">Détection de maladies du riz par vision par ordinateur</p>
+    <ul class="project-grid">
+      <li class="card lift project-card featured">
+        <div class="top">
+          <span class="tile spot"><svg class="i" aria-hidden="true"><use href="#i-leaf"/></svg></span>
+          <span class="meta"><span class="chip">2026</span></span>
         </div>
-        <div class="ix-body">
-          <p data-i18n="p.riceguard.desc">Application Android hors-ligne qui identifie les maladies foliaires du riz à partir d'une photo. Un CNN (MobileNetV2, transfert d'apprentissage) atteint 99 % de précision, converti en modèle TFLite de 3,3 Mo pour une inférence en 45 ms sur téléphone.</p>
-          <p class="stack"><span>MobileNetV2</span><span>TensorFlow Lite</span><span>React Native</span><span>Android</span></p>
-        </div>
+        <h3 data-i18n="p.riceguard.title">RiceGuard</h3>
+        <p class="role" data-i18n="p.riceguard.role">Détection de maladies du riz par vision par ordinateur</p>
+        <p class="desc" data-i18n="p.riceguard.desc">Application Android hors-ligne qui identifie les maladies foliaires du riz à partir d'une photo. Un CNN (MobileNetV2, transfert d'apprentissage) atteint 99 % de précision, converti en modèle TFLite de 3,3 Mo pour une inférence en 45 ms sur téléphone.</p>
+        <div class="tags"><span>MobileNetV2</span><span>TensorFlow Lite</span><span>React Native</span><span>Android</span></div>
       </li>
-      <li>
-        <span class="ix-year">2026</span>
-        <div>
-          <h3 class="ix-title" data-i18n="p.tellme.title">TellmE</h3>
-          <p class="ix-role" data-i18n="p.tellme.role">Assistant documentaire par recherche augmentée (RAG)</p>
+      <li class="card lift project-card">
+        <div class="top">
+          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg></span>
+          <span class="meta"><span class="chip">2026</span></span>
         </div>
-        <div class="ix-body">
-          <p data-i18n="p.tellme.desc">Application de dialogue avec ses propres documents (PDF, DOCX, TXT) : les réponses citent la page source exacte. Interface en streaming mot-par-mot, architecture découplée pour brancher un backend réel sans réécrire les composants.</p>
-          <p class="stack"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>shadcn/ui</span></p>
-        </div>
+        <h3 data-i18n="p.tellme.title">TellmE</h3>
+        <p class="role" data-i18n="p.tellme.role">Assistant documentaire par recherche augmentée (RAG)</p>
+        <p class="desc" data-i18n="p.tellme.desc">Application de dialogue avec ses propres documents (PDF, DOCX, TXT) : les réponses citent la page source exacte. Interface en streaming mot-par-mot, architecture découplée pour brancher un backend réel sans réécrire les composants.</p>
+        <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>shadcn/ui</span></div>
       </li>
-      <li>
-        <span class="ix-year">2025</span>
-        <div>
-          <h3 class="ix-title" data-i18n="p.mef.title">Assistant IA d'orientation</h3>
-          <p class="ix-role" data-i18n="p.mef.role">Prototype d'orientation des stagiaires (FastAPI)</p>
+      <li class="card lift project-card">
+        <div class="top">
+          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-compass"/></svg></span>
+          <span class="meta"><span class="chip">2025</span></span>
         </div>
-        <div class="ix-body">
-          <p data-i18n="p.mef.desc">Conception d'un prototype d'orientation des candidats vers les structures pertinentes selon leur profil, avec une attention particulière à la pertinence et à la transparence des recommandations.</p>
-          <p class="stack"><span>Python</span><span>FastAPI</span><span>NLP</span></p>
-        </div>
+        <h3 data-i18n="p.mef.title">Assistant IA d'orientation</h3>
+        <p class="role" data-i18n="p.mef.role">Prototype d'orientation des stagiaires (FastAPI)</p>
+        <p class="desc" data-i18n="p.mef.desc">Conception d'un prototype d'orientation des candidats vers les structures pertinentes selon leur profil, avec une attention particulière à la pertinence et à la transparence des recommandations.</p>
+        <div class="tags"><span>Python</span><span>FastAPI</span><span>NLP</span></div>
       </li>
 
-            <!-- Commentaire
-      <li class="entry">
+           <!-- Commentaire
+     <li class="entry">
         <span class="when">2026</span>
         <div>
           <h3 data-i18n="p.ayestream.title">AyeStream</h3>
           <span class="role" data-i18n="p.ayestream.role">Marketplace SaaS de vente d'abonnements</span>
           <p data-i18n="p.ayestream.desc">Plateforme de vente d'abonnements streaming et outils IA, avec attribution automatique et sécurisée des comptes, paiement en ligne vérifié par signature, panneau d'administration complet.</p>
-          <div class="tags"><span>Next.js</span><span>Supabase</span><span>PostgreSQL</span><span>Admin panel</span></div>
+          <div class="tags"><span>Next.js</span><span>Supabase</span><span>Paiement en ligne</span></div>
         </div>
       </li>
       -->
@@ -109,18 +106,31 @@
         </div>
       </li>
       -->
-      <li>
-        <span class="ix-year">2026</span>
-        <div>
-          <h3 class="ix-title" data-i18n="p.eurusd.title">Bot de trading EUR/USD</h3>
-          <p class="ix-role" data-i18n="p.eurusd.role">Système algorithmique en Python / MetaTrader 5</p>
-          <span class="ix-status" data-i18n="p.eurusd.status">En amélioration</span>
+      <li class="card lift project-card">
+        <div class="top">
+          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-trending-up"/></svg></span>
+          <span class="meta"><span class="chip spot" data-i18n="p.eurusd.status">En amélioration</span><span class="chip">2026</span></span>
         </div>
-        <div class="ix-body">
-          <p data-i18n="p.eurusd.desc">Système de trading combinant analyse de structure de marché, score de tendance composite, filtres anti faux-signaux et gestion du risque, affiné par des cycles successifs de backtesting.</p>
-          <p class="stack"><span>Python</span><span>MetaTrader 5</span><span>Machine Learning</span></p>
-        </div>
+        <h3 data-i18n="p.eurusd.title">Bot de trading EUR/USD</h3>
+        <p class="role" data-i18n="p.eurusd.role">Système algorithmique en Python / MetaTrader 5</p>
+        <p class="desc" data-i18n="p.eurusd.desc">Système de trading combinant analyse de structure de marché, score de tendance composite, filtres anti faux-signaux et gestion du risque, affiné par des cycles successifs de backtesting.</p>
+        <div class="tags"><span>Python</span><span>MetaTrader 5</span><span>Machine Learning</span></div>
       </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="block-head">
+      <h2><span class="n">02</span><span data-i18n="projects.other">Autres réalisations</span></h2>
+    </div>
+    <ol class="card minor">
+      <li><span class="n">01</span><h3 data-i18n="p.other1">Système de résumé automatique de texte (NLP)</h3><span class="chip">NLP</span></li>
+      <li><span class="n">02</span><h3 data-i18n="p.other2">Optimisation et planification automatique d'examens par modèle algorithmique</h3><span class="chip" data-i18n="p.other2.domain">Optimisation</span></li>
+      <li><span class="n">03</span><h3 data-i18n="p.other3">Chatbot open source de questions-réponses</h3><span class="chip">Chatbot</span></li>
+      <li><span class="n">04</span><h3 data-i18n="p.other4">Segmentation d'images et reconnaissance de caractères (vision par ordinateur)</h3><span class="chip" data-i18n="p.other4.domain">Vision par ordinateur</span></li>
+      <li><span class="n">05</span><h3 data-i18n="p.other5">Prédiction du stade d'une maladie rénale chronique</h3><span class="chip">Machine Learning</span></li>
     </ol>
   </div>
 </section>
@@ -128,47 +138,32 @@
 <section class="block">
   <div class="wrap">
     <div class="block-head">
-      <h2 data-i18n="projects.other">Autres réalisations</h2>
+      <h2><span class="n">03</span><span data-i18n="about.experience">Expérience professionnelle</span></h2>
     </div>
-    <ol class="minor">
-      <li><span class="n">01</span><div><h3 data-i18n="p.other1">Système de résumé automatique de texte (NLP)</h3><span class="label">NLP</span></div></li>
-      <li><span class="n">02</span><div><h3 data-i18n="p.other2">Optimisation et planification automatique d'examens par modèle algorithmique</h3><span class="label" data-i18n="p.other2.domain">Optimisation</span></div></li>
-      <li><span class="n">03</span><div><h3 data-i18n="p.other3">Chatbot open source de questions-réponses</h3><span class="label">Chatbot</span></div></li>
-      <li><span class="n">04</span><div><h3 data-i18n="p.other4">Segmentation d'images et reconnaissance de caractères (vision par ordinateur)</h3><span class="label" data-i18n="p.other4.domain">Vision par ordinateur</span></div></li>
-      <li><span class="n">05</span><div><h3 data-i18n="p.other5">Prédiction du stade d'une maladie rénale chronique</h3><span class="label">Machine Learning</span></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <div class="block-head">
-      <h2 data-i18n="about.experience">Expérience professionnelle</h2>
-    </div>
-    <ol class="ledger">
-      <li>
+    <ol class="timeline">
+      <li class="tl-item">
         <span class="when" data-i18n="exp0.when">2026</span>
-        <div>
+        <div class="card">
           <h3 data-i18n="exp0.role">Stagiaire en développement d'agents IA</h3>
-          <span class="org" data-i18n="exp0.org">PULSIA Group</span>
+          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp0.org">PULSIA Group</span></span>
+          <p data-i18n="exp0.desc">Développement d'un agent IA dédié à la réservation de voyages.</p>
         </div>
-        <p data-i18n="exp0.desc">Développement d'un agent IA dédié à la réservation de voyages.</p>
       </li>
-      <li>
+      <li class="tl-item">
         <span class="when" data-i18n="exp1.when">Mai 2025 – Août 2025</span>
-        <div>
+        <div class="card">
           <h3 data-i18n="exp1.role">Stagiaire Développeur IA</h3>
-          <span class="org" data-i18n="exp1.org">Ministère de l'Économie et des Finances, Cotonou</span>
+          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp1.org">Ministère de l'Économie et des Finances, Cotonou</span></span>
+          <p data-i18n="exp1.desc">Développement d'un système intelligent de gestion des missions officielles ; analyse et modélisation de données pour l'optimisation budgétaire ; intégration d'outils de prédiction des coûts en appui à la décision.</p>
         </div>
-        <p data-i18n="exp1.desc">Développement d'un système intelligent de gestion des missions officielles ; analyse et modélisation de données pour l'optimisation budgétaire ; intégration d'outils de prédiction des coûts en appui à la décision.</p>
       </li>
-      <li>
+      <li class="tl-item">
         <span class="when" data-i18n="exp2.when">Août 2024 – Septembre 2024</span>
-        <div>
+        <div class="card">
           <h3 data-i18n="exp2.role">Stagiaire Développeur IA</h3>
-          <span class="org" data-i18n="exp2.org">Holding Bourjon Investment, Cotonou</span>
+          <span class="org"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="exp2.org">Holding Bourjon Investment, Cotonou</span></span>
+          <p data-i18n="exp2.desc">Contribution à un chatbot intelligent pour une application de mentorat ; création d'une application de traitement automatique de factures ; entraînement d'un modèle de prédiction.</p>
         </div>
-        <p data-i18n="exp2.desc">Contribution à un chatbot intelligent pour une application de mentorat ; création d'une application de traitement automatique de factures ; entraînement d'un modèle de prédiction.</p>
       </li>
     </ol>
   </div>
@@ -177,32 +172,34 @@
 <section class="block">
   <div class="wrap">
     <div class="block-head">
-      <h2 data-i18n="projects.hackathons">Hackathons &amp; concours</h2>
+      <h2><span class="n">04</span><span data-i18n="projects.hackathons">Hackathons &amp; concours</span></h2>
     </div>
-    <ol class="ledger">
-      <li>
-        <span class="when big-when" data-i18n="ui.first">1re</span>
-        <div>
-          <span class="prize" data-i18n="achv.winner">Lauréat</span>
-          <h3 data-i18n="achv1.title">Lauréat — Idéathon Sécurité Routière</h3>
+    <div class="achv">
+      <div class="card lift achv-card winner">
+        <div class="top">
+          <span class="rank" data-i18n="ui.first">1re</span>
+          <span class="tile spot"><svg class="i" aria-hidden="true"><use href="#i-trophy"/></svg></span>
         </div>
+        <span class="chip spot" style="align-self:flex-start" data-i18n="achv.winner">Lauréat</span>
+        <h3 data-i18n="achv1.title">Lauréat — Idéathon Sécurité Routière</h3>
         <p data-i18n="achv1.desc">1ère place avec InTraSys, système de feux tricolores intelligents pensé pour fluidifier et sécuriser le trafic. Organisé par le C3E (Centre pour l'Employabilité et l'Entrepreneuriat de l'UAC) dans le cadre de l'Idéathon Sécurité Routière.</p>
-      </li>
-      <li>
-        <span class="when">2025</span>
-        <div>
-          <h3 data-i18n="achv2.title">Hackathon IA 2025 — ASIN</h3>
+      </div>
+      <div class="card lift achv-card">
+        <div class="top">
+          <span class="chip">2025</span>
+          <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-award"/></svg></span>
         </div>
+        <h3 data-i18n="achv2.title">Hackathon IA 2025 — ASIN</h3>
         <p data-i18n="achv2.desc">Conception d'une plateforme intégrant l'IA pour faciliter l'accès à l'information sur le foncier aux citoyens béninois.</p>
-      </li>
-    </ol>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap">
     <div class="block-head">
-      <h2 data-i18n="projects.certificates">Certificats</h2>
+      <h2><span class="n">05</span><span data-i18n="projects.certificates">Certificats</span></h2>
     </div>
     <ol class="ledger">
       <li>
@@ -219,7 +216,7 @@
 <section class="block">
   <div class="wrap">
     <div class="block-head">
-      <h2 data-i18n="about.education">Formation</h2>
+      <h2><span class="n">06</span><span data-i18n="about.education">Formation</span></h2>
     </div>
     <ol class="ledger">
       <li>
@@ -243,7 +240,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="label foot-q" data-i18n="cta.title">Un projet, un stage, une question ? Écrivez-moi.</p>
+    <p class="foot-q" data-i18n="cta.title">Un projet, un stage, une question ? Écrivez-moi.</p>
     <a class="big-mail" href="mailto:renarto2005@gmail.com">renarto2005@gmail.com&nbsp;<span class="arr" aria-hidden="true">↗</span></a>
     <div class="foot-row">
       <span>© 2026 Brejnev KPELLY. <span data-i18n="footer.rights">Tous droits réservés.</span></span>
